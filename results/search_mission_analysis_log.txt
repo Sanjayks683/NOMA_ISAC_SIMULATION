@@ -1,0 +1,42 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+Survivor  (48) ideal navigation     P_d at gamma [-20 -15 -10]: [1 1 0.98] | median position [2 4 7] cm (RMS [4 6 11])
+Survivor  (48) 3 mm, no autofocus   P_d at gamma [-20 -15 -10]: [0.79 0.65 0.31] | median position [36 41 35] cm (RMS [51 54 51])
+Survivor  (48) 3 mm, autofocus      P_d at gamma [-20 -15 -10]: [1 1 0.56] | median position [42 40 34] cm (RMS [52 53 47])
+Vehicle   (24) ideal navigation     P_d at gamma [-20 -15 -10]: [1 1 1] | median position [2 3 5] cm (RMS [2 4 6])
+Vehicle   (24) 3 mm, no autofocus   P_d at gamma [-20 -15 -10]: [0.88 0.88 0.88] | median position [32 33 32] cm (RMS [46 46 46])
+Vehicle   (24) 3 mm, autofocus      P_d at gamma [-20 -15 -10]: [1 1 1] | median position [28 28 29] cm (RMS [44 43 44])
+Debris    (48) ideal navigation     P_d at gamma [-20 -15 -10]: [1 0.94 0.062] | median position [5 8 8] cm (RMS [7 12 12])
+Debris    (48) 3 mm, no autofocus   P_d at gamma [-20 -15 -10]: [0.65 0.21 0.021] | median position [32 18 21] cm (RMS [50 28 21])
+Debris    (48) 3 mm, autofocus      P_d at gamma [-20 -15 -10]: [1 0.35 0.021] | median position [39 30 75] cm (RMS [58 39 75])
+False alarms, ideal navigation    : [0 0 0] in 0.031 km^2 of target-free image per gamma -> [0 0 0] per km^2
+False alarms, 3 mm, no autofocus  : [0 0 0] in 0.031 km^2 of target-free image per gamma -> [0 0 0] per km^2
+False alarms, 3 mm, autofocus     : [0 1 0] in 0.031 km^2 of target-free image per gamma -> [0 32.8 0] per km^2
+Coverage model: SCR = model + -2.0 dB (median over 120 ideal tiles)
+Mission: 0.140 km^2 in 155 s (0.05 km^2/min)

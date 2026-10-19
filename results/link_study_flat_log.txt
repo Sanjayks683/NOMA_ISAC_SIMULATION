@@ -1,0 +1,113 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+CC, OFDM, per symbol           (flat) Survivor BLER NOMA [0.86 0.49 0.22 0.096 0.034 0.011 0.0052 0.0021] | OMA [0.99 0.8 0.45 0.21 0.071 0.025 0.01 0.0043] (324 s)
+CC, OFDM, per symbol           (flat) Rescue   BLER NOMA [0.11 0.011 0.0018 0 0 0 0 0] | OMA [0.029 0.0032 0.00073 0 0 0 0 0]
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+CC, OFDM, frame interleaved    (flat) Survivor BLER NOMA [0.98 0.57 0.14 0.011 0.00015 0 0 0] | OMA [1 0.94 0.49 0.091 0.0013 0 0 0] (672 s)
+CC, OFDM, frame interleaved    (flat) Rescue   BLER NOMA [0.02 0 0 0 0 0 0 0] | OMA [0.001 0 0 0 0 0 0 0]
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+CC, OTFS                       (flat) Survivor BLER NOMA [0.98 0.65 0.23 0.013 0.00054 0 0 0] | OMA [1 0.98 0.66 0.18 0.013 0 0 0] (985 s)
+CC, OTFS                       (flat) Rescue   BLER NOMA [0.031 0 0 0 0 0 0 0] | OMA [0.00088 0 0 0 0 0 0 0]
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+CC, AFDM                       (flat) Survivor BLER NOMA [0.83 0.5 0.23 0.079 0.033 0.01 0.0036 0.002] | OMA [0.98 0.82 0.47 0.18 0.074 0.02 0.0077 0.0038] (1336 s)
+CC, AFDM                       (flat) Rescue   BLER NOMA [0.11 0.0075 0.00054 0 9.8e-05 0 0 0] | OMA [0.031 0.0016 4.9e-05 0 4.9e-05 0 0 0]
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+LDPC, OFDM, per symbol         (flat) Survivor BLER NOMA [0.86 0.46 0.2 0.085 0.03 0.01 0.0043 0.0022] | OMA [0.99 0.78 0.43 0.19 0.069 0.023 0.0098 0.004] (1922 s)
+LDPC, OFDM, per symbol         (flat) Rescue   BLER NOMA [0.091 0.0082 0.0017 0 0 0 0 0] | OMA [0.023 0.0029 0.00088 0 0 0 0 0]
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+LDPC, OFDM, frame interleaved  (flat) Survivor BLER NOMA [0.99 0.54 0.11 0.0033 0 0 0 0] | OMA [1 0.94 0.45 0.066 0 0 0 0] (2350 s)
+LDPC, OFDM, frame interleaved  (flat) Rescue   BLER NOMA [0.0021 0 0 0 0 0 0 0] | OMA [0 0 0 0 0 0 0 0]
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+LDPC, OTFS                     (flat) Survivor BLER NOMA [0.99 0.61 0.18 0.0017 0 0 0 0] | OMA [1 0.98 0.63 0.16 0.0069 0 0 0] (2807 s)
+LDPC, OTFS                     (flat) Rescue   BLER NOMA [0.008 0 0 0 0 0 0 0] | OMA [0 0 0 0 0 0 0 0]
+link_study('flat') complete (46.8 min).

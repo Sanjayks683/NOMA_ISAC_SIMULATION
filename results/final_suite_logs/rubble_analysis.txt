@@ -1,0 +1,61 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+
+== T = 0.2 s: 120 slices, 0.208 km^2, 934 scatterers per km^2 (105 s per slice)
+  ideal navigation       CA (mission)               P_d debris / survivor: no scatterers 0.67 / 1.00, thr 15.0 dB, FA 4.8 /km^2 | scatterers 0.00 / 0.01 (thr 28.0 dB) | at the clutter threshold 0.65 / 1.00 with 231 confusers /km^2
+  ideal navigation       CA, texture-scale window   P_d debris / survivor: no scatterers 0.74 / 0.99, thr 13.7 dB, FA 4.8 /km^2 | scatterers 0.00 / 0.03 (thr 21.7 dB) | at the clutter threshold 0.74 / 0.99 with 322 confusers /km^2
+  ideal navigation       CA + variability index     P_d debris / survivor: no scatterers 0.71 / 1.00, thr 4.3 dB, FA 9.6 /km^2 | scatterers 0.00 / 0.01 (thr 17.0 dB) | at the clutter threshold 0.69 / 1.00 with 240 confusers /km^2
+  ideal navigation       oracle texture             P_d debris / survivor: no scatterers 0.77 / 0.99, thr 14.5 dB, FA 9.6 /km^2 | scatterers 0.01 / 0.02 (thr 32.0 dB) | at the clutter threshold 0.77 / 0.99 with 370 confusers /km^2
+  3 mm, cued autofocus   CA (mission)               P_d debris / survivor: no scatterers 0.40 / 0.97, thr 16.6 dB, FA 4.8 /km^2 | scatterers 0.00 / 0.01 (thr 28.0 dB) | at the clutter threshold 0.39 / 0.97 with 187 confusers /km^2
+  3 mm, cued autofocus   CA, texture-scale window   P_d debris / survivor: no scatterers 0.50 / 0.97, thr 15.3 dB, FA 4.8 /km^2 | scatterers 0.00 / 0.03 (thr 21.7 dB) | at the clutter threshold 0.49 / 0.97 with 221 confusers /km^2
+  3 mm, cued autofocus   CA + variability index     P_d debris / survivor: no scatterers 0.37 / 0.97, thr 6.1 dB, FA 9.6 /km^2 | scatterers 0.00 / 0.01 (thr 16.9 dB) | at the clutter threshold 0.37 / 0.97 with 192 confusers /km^2
+  3 mm, cued autofocus   oracle texture             P_d debris / survivor: no scatterers 0.61 / 0.98, thr 15.4 dB, FA 14.4 /km^2 | scatterers 0.01 / 0.02 (thr 31.7 dB) | at the clutter threshold 0.60 / 0.98 with 322 confusers /km^2
+  refocused CA statistic of the debris: median 15.7 dB (threshold 16.6 dB)
+  Debris   position error (median, m), 95 found: ideal 0.12 | cued AF 0.27 | velocity aided [0.09 0.11 0.13 0.17 0.34] (sigma_v [0 0.5 1 2 5] cm/s) | reference reflector 0.10
+  Survivor position error (median, m), 233 found: ideal 0.09 | cued AF 0.25 | velocity aided [0.07 0.08 0.1 0.14 0.28] (sigma_v [0 0.5 1 2 5] cm/s) | reference reflector 0.07
+
+== T = 0.4 s: 120 slices, 0.208 km^2, 934 scatterers per km^2 (436 s per slice)
+  ideal navigation       CA (mission)               P_d debris / survivor: no scatterers 0.97 / 1.00, thr 15.5 dB, FA 4.8 /km^2 | scatterers 0.00 / 0.00 (thr 30.5 dB) | at the clutter threshold 0.96 / 1.00 with 389 confusers /km^2
+  ideal navigation       CA, texture-scale window   P_d debris / survivor: no scatterers 1.00 / 1.00, thr 13.1 dB, FA 4.8 /km^2 | scatterers 0.00 / 0.00 (thr 24.9 dB) | at the clutter threshold 1.00 / 1.00 with 509 confusers /km^2
+  ideal navigation       CA + variability index     P_d debris / survivor: no scatterers 0.97 / 1.00, thr 5.3 dB, FA 9.6 /km^2 | scatterers 0.00 / 0.00 (thr 19.9 dB) | at the clutter threshold 0.96 / 1.00 with 403 confusers /km^2
+  ideal navigation       oracle texture             P_d debris / survivor: no scatterers 0.95 / 1.00, thr 14.8 dB, FA 19.2 /km^2 | scatterers 0.00 / 0.02 (thr 35.1 dB) | at the clutter threshold 0.95 / 1.00 with 524 confusers /km^2
+  3 mm, cued autofocus   CA (mission)               P_d debris / survivor: no scatterers 0.58 / 0.96, thr 16.3 dB, FA 0.0 /km^2 | scatterers 0.00 / 0.01 (thr 28.7 dB) | at the clutter threshold 0.59 / 0.96 with 240 confusers /km^2
+  3 mm, cued autofocus   CA, texture-scale window   P_d debris / survivor: no scatterers 0.58 / 0.93, thr 15.1 dB, FA 4.8 /km^2 | scatterers 0.00 / 0.01 (thr 23.3 dB) | at the clutter threshold 0.58 / 0.93 with 264 confusers /km^2
+  3 mm, cued autofocus   CA + variability index     P_d debris / survivor: no scatterers 0.58 / 0.96, thr 6.1 dB, FA 0.0 /km^2 | scatterers 0.00 / 0.01 (thr 18.3 dB) | at the clutter threshold 0.60 / 0.96 with 245 confusers /km^2
+  3 mm, cued autofocus   oracle texture             P_d debris / survivor: no scatterers 0.72 / 1.00, thr 15.5 dB, FA 24.0 /km^2 | scatterers 0.00 / 0.02 (thr 34.2 dB) | at the clutter threshold 0.74 / 1.00 with 365 confusers /km^2
+  refocused CA statistic of the debris: median 16.9 dB (threshold 16.3 dB)
+  Debris   position error (median, m), 139 found: ideal 0.11 | cued AF 0.21 | velocity aided [0.15 0.16 0.16 0.18 0.31] (sigma_v [0 0.5 1 2 5] cm/s) | reference reflector 0.16
+  Survivor position error (median, m), 230 found: ideal 0.09 | cued AF 0.19 | velocity aided [0.13 0.12 0.14 0.17 0.28] (sigma_v [0 0.5 1 2 5] cm/s) | reference reflector 0.12
+rubble_study analysis complete (0.1 min).
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+height 0 m: ground-range shift flat [0 0 0] m (predicted [0 0 0]), with height [0 0 0] m; peak vs 0 m: [0 0 0] dB
+height 1 m: ground-range shift flat [-0.54 -0.4 -0.31] m (predicted [-0.54 -0.4 -0.31]), with height [0 0 0] m; peak vs 0 m: [0.07 0.06 0.01] dB
+height 2 m: ground-range shift flat [-1.08 -0.78 -0.62] m (predicted [-1.08 -0.79 -0.62]), with height [0 0 0] m; peak vs 0 m: [0.14 0.1 0.05] dB
+height 3 m: ground-range shift flat [-1.6 -1.17 -0.92] m (predicted [-1.6 -1.17 -0.92]), with height [0 0 0] m; peak vs 0 m: [0.21 0.15 0.09] dB
+height 5 m: ground-range shift flat [-2.63 -1.91 -1.5] m (predicted [-2.63 -1.91 -1.5]), with height [0 0 0] m; peak vs 0 m: [0.35 0.24 0.15] dB
+rubble_study terrain complete (4.2 min).

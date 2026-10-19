@@ -1,0 +1,179 @@
+[Warning: Directory already exists.] 
+[> In strip_mission>run_worker (line 207)
+In strip_mission (line 68)] 
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+Mission 1, lane 3 (k = 1, y = -38.0 m, heading +1): 389 x 4000 pixels, 20 slices, 8 autofocus blocks
+  slice  1/20 x =  10.0 m, t =   76.5 s, 2 targets simulated, 80340 patches, phase error 3.27 rad; 7 + 6 cued (136 s)
+  slice  2/20 x =  30.0 m, t =   77.8 s, 2 targets simulated, 80340 patches, phase error 2.87 rad; Debris 2.74 -> 4.32 rad; Debris 2.94 -> 1.38 rad; 8 + 8 cued (265 s)
+  slice  3/20 x =  50.0 m, t =   79.1 s, 3 targets simulated, 80340 patches, phase error 0.37 rad; 7 + 7 cued (391 s)
+  slice  4/20 x =  70.0 m, t =   80.5 s, 1 targets simulated, 80340 patches, phase error 1.29 rad; 5 + 5 cued (513 s)
+  slice  5/20 x =  90.0 m, t =   81.8 s, 1 targets simulated, 80340 patches, phase error 0.95 rad; 10 + 10 cued (640 s)
+  slice  6/20 x = 110.0 m, t =   83.1 s, 0 targets simulated, 80340 patches, phase error 2.00 rad; 9 + 9 cued (772 s)
+  slice  7/20 x = 130.0 m, t =   84.5 s, 1 targets simulated, 80340 patches, phase error 2.49 rad; 9 + 9 cued (898 s)
+  slice  8/20 x = 150.0 m, t =   85.8 s, 2 targets simulated, 80340 patches, phase error 1.98 rad; Survivor 1.89 -> 0.14 rad; 10 + 8 cued (1024 s)
+  slice  9/20 x = 170.0 m, t =   87.1 s, 2 targets simulated, 80340 patches, phase error 0.65 rad; 6 + 6 cued (1147 s)
+  slice 10/20 x = 190.0 m, t =   88.5 s, 2 targets simulated, 80340 patches, phase error 0.67 rad; Debris 0.75 -> 0.23 rad; 9 + 8 cued (1275 s)
+  slice 11/20 x = 210.0 m, t =   89.8 s, 2 targets simulated, 80340 patches, phase error 1.48 rad; 8 + 8 cued (1400 s)
+  slice 12/20 x = 230.0 m, t =   91.1 s, 1 targets simulated, 80340 patches, phase error 1.78 rad; Vehicle 1.90 -> 0.03 rad; 8 + 6 cued (1519 s)
+  slice 13/20 x = 250.0 m, t =   92.5 s, 2 targets simulated, 80340 patches, phase error 1.66 rad; 11 + 11 cued (1645 s)
+  slice 14/20 x = 270.0 m, t =   93.8 s, 1 targets simulated, 80340 patches, phase error 0.53 rad; Survivor 0.51 -> 0.08 rad; 8 + 8 cued (1766 s)
+  slice 15/20 x = 290.0 m, t =   95.1 s, 1 targets simulated, 80340 patches, phase error 0.65 rad; 11 + 11 cued (1893 s)
+  slice 16/20 x = 310.0 m, t =   96.5 s, 1 targets simulated, 80340 patches, phase error 1.08 rad; 7 + 7 cued (2017 s)
+  slice 17/20 x = 330.0 m, t =   97.8 s, 1 targets simulated, 80340 patches, phase error 1.42 rad; 11 + 11 cued (2143 s)
+  slice 18/20 x = 350.0 m, t =   99.1 s, 0 targets simulated, 80340 patches, phase error 1.82 rad; 9 + 9 cued (2268 s)
+  slice 19/20 x = 370.0 m, t =  100.5 s, 0 targets simulated, 80340 patches, phase error 1.53 rad; 10 + 10 cued (2392 s)
+  slice 20/20 x = 390.0 m, t =  101.8 s, 0 targets simulated, 80340 patches, phase error 1.00 rad; 9 + 9 cued (2516 s)
+Mission 1 lane 3 saved (41.9 min).
+worker 1: 41.9 min so far
+Mission 3, lane 6 (k = 4, y = 92.8 m, heading -1): 389 x 4000 pixels, 20 slices, 8 autofocus blocks
+  slice  1/20 x =  10.0 m, t =  211.5 s, 0 targets simulated, 80340 patches, phase error 1.60 rad; 8 + 8 cued (123 s)
+  slice  2/20 x =  30.0 m, t =  210.2 s, 1 targets simulated, 80340 patches, phase error 1.97 rad; 10 + 10 cued (246 s)
+  slice  3/20 x =  50.0 m, t =  208.8 s, 1 targets simulated, 80340 patches, phase error 1.39 rad; Survivor 1.41 -> 0.24 rad; 11 + 11 cued (370 s)
+  slice  4/20 x =  70.0 m, t =  207.5 s, 2 targets simulated, 80340 patches, phase error 1.72 rad; 5 + 5 cued (489 s)
+  slice  5/20 x =  90.0 m, t =  206.2 s, 1 targets simulated, 80340 patches, phase error 2.14 rad; Debris 1.99 -> 2.38 rad; 12 + 12 cued (614 s)
+  slice  6/20 x = 110.0 m, t =  204.8 s, 1 targets simulated, 80340 patches, phase error 0.87 rad; 10 + 10 cued (738 s)
+  slice  7/20 x = 130.0 m, t =  203.5 s, 0 targets simulated, 80340 patches, phase error 2.57 rad; 9 + 9 cued (861 s)
+  slice  8/20 x = 150.0 m, t =  202.2 s, 0 targets simulated, 80340 patches, phase error 2.18 rad; 11 + 11 cued (986 s)
+  slice  9/20 x = 170.0 m, t =  200.8 s, 0 targets simulated, 80340 patches, phase error 0.70 rad; 11 + 11 cued (1111 s)
+  slice 10/20 x = 190.0 m, t =  199.5 s, 0 targets simulated, 80340 patches, phase error 1.20 rad; 5 + 5 cued (1232 s)
+  slice 11/20 x = 210.0 m, t =  198.2 s, 0 targets simulated, 80340 patches, phase error 3.10 rad; 10 + 10 cued (1356 s)
+  slice 12/20 x = 230.0 m, t =  196.8 s, 0 targets simulated, 80340 patches, phase error 1.35 rad; 9 + 9 cued (1481 s)
+  slice 13/20 x = 250.0 m, t =  195.5 s, 0 targets simulated, 80340 patches, phase error 2.54 rad; 9 + 9 cued (1604 s)
+  slice 14/20 x = 270.0 m, t =  194.2 s, 1 targets simulated, 80340 patches, phase error 1.30 rad; 15 + 15 cued (1731 s)
+  slice 15/20 x = 290.0 m, t =  192.8 s, 1 targets simulated, 80340 patches, phase error 2.23 rad; 10 + 10 cued (1854 s)
+  slice 16/20 x = 310.0 m, t =  191.5 s, 2 targets simulated, 80340 patches, phase error 2.58 rad; 8 + 8 cued (1975 s)
+  slice 17/20 x = 330.0 m, t =  190.2 s, 1 targets simulated, 80340 patches, phase error 0.66 rad; Vehicle 0.72 -> 0.04 rad; 8 + 7 cued (2095 s)
+  slice 18/20 x = 350.0 m, t =  188.8 s, 2 targets simulated, 80340 patches, phase error 0.44 rad; 7 + 7 cued (2217 s)
+  slice 19/20 x = 370.0 m, t =  187.5 s, 2 targets simulated, 80340 patches, phase error 1.08 rad; Vehicle 0.88 -> 0.07 rad; 11 + 10 cued (2339 s)
+  slice 20/20 x = 390.0 m, t =  186.2 s, 2 targets simulated, 80340 patches, phase error 0.60 rad; 9 + 9 cued (2461 s)
+Mission 3 lane 6 saved (41.0 min).
+worker 1: 83.0 min so far
+Mission 5, lane 2 (k = 0, y = -81.6 m, heading -1): 389 x 4000 pixels, 20 slices, 8 autofocus blocks
+  slice  1/20 x =  10.0 m, t =   65.2 s, 0 targets simulated, 80340 patches, phase error 1.65 rad; 10 + 10 cued (125 s)
+  slice  2/20 x =  30.0 m, t =   63.9 s, 0 targets simulated, 80340 patches, phase error 1.93 rad; 13 + 14 cued (252 s)
+  slice  3/20 x =  50.0 m, t =   62.6 s, 0 targets simulated, 80340 patches, phase error 0.19 rad; 8 + 8 cued (375 s)
+  slice  4/20 x =  70.0 m, t =   61.2 s, 0 targets simulated, 80340 patches, phase error 2.27 rad; 8 + 7 cued (497 s)
+  slice  5/20 x =  90.0 m, t =   59.9 s, 0 targets simulated, 80340 patches, phase error 0.67 rad; 14 + 14 cued (624 s)
+  slice  6/20 x = 110.0 m, t =   58.6 s, 0 targets simulated, 80340 patches, phase error 1.22 rad; 12 + 12 cued (754 s)
+  slice  7/20 x = 130.0 m, t =   57.2 s, 0 targets simulated, 80340 patches, phase error 1.49 rad; 14 + 14 cued (885 s)
+  slice  8/20 x = 150.0 m, t =   55.9 s, 0 targets simulated, 80340 patches, phase error 2.35 rad; 10 + 10 cued (1009 s)
+  slice  9/20 x = 170.0 m, t =   54.6 s, 1 targets simulated, 80340 patches, phase error 1.35 rad; 8 + 8 cued (1131 s)
+  slice 10/20 x = 190.0 m, t =   53.2 s, 1 targets simulated, 80340 patches, phase error 0.59 rad; Vehicle 0.57 -> 0.08 rad; 12 + 11 cued (1253 s)
+  slice 11/20 x = 210.0 m, t =   51.9 s, 1 targets simulated, 80340 patches, phase error 1.09 rad; 10 + 10 cued (1377 s)
+  slice 12/20 x = 230.0 m, t =   50.6 s, 0 targets simulated, 80340 patches, phase error 2.49 rad; 9 + 9 cued (1500 s)
+  slice 13/20 x = 250.0 m, t =   49.2 s, 1 targets simulated, 80340 patches, phase error 0.25 rad; 10 + 10 cued (1623 s)
+  slice 14/20 x = 270.0 m, t =   47.9 s, 1 targets simulated, 80340 patches, phase error 0.86 rad; Survivor 0.88 -> 0.19 rad; 15 + 15 cued (1747 s)
+  slice 15/20 x = 290.0 m, t =   46.6 s, 1 targets simulated, 80340 patches, phase error 1.75 rad; 12 + 12 cued (1871 s)
+  slice 16/20 x = 310.0 m, t =   45.2 s, 0 targets simulated, 80340 patches, phase error 1.22 rad; 7 + 6 cued (1997 s)
+  slice 17/20 x = 330.0 m, t =   43.9 s, 1 targets simulated, 80340 patches, phase error 3.11 rad; 11 + 11 cued (2125 s)
+  slice 18/20 x = 350.0 m, t =   42.6 s, 1 targets simulated, 80340 patches, phase error 0.17 rad; Vehicle 0.13 -> 0.07 rad; 15 + 14 cued (2248 s)
+  slice 19/20 x = 370.0 m, t =   41.2 s, 3 targets simulated, 80340 patches, phase error 1.12 rad; 10 + 10 cued (2370 s)
+  slice 20/20 x = 390.0 m, t =   39.9 s, 2 targets simulated, 80340 patches, phase error 1.81 rad; Debris 1.74 -> 1.55 rad; Debris 1.86 -> 1.47 rad; 7 + 8 cued (2492 s)
+Mission 5 lane 2 saved (41.5 min).
+worker 1: 124.5 min so far
+Mission 1, lane 5 (k = 3, y = 49.2 m, heading +1): 389 x 4000 pixels, 20 slices, 8 autofocus blocks
+  slice  1/20 x =  10.0 m, t =  149.6 s, 2 targets simulated, 80340 patches, phase error 0.87 rad; 8 + 8 cued (124 s)
+  slice  2/20 x =  30.0 m, t =  150.9 s, 3 targets simulated, 80340 patches, phase error 0.89 rad; Debris 0.85 -> 2.35 rad; 4 + 4 cued (243 s)
+  slice  3/20 x =  50.0 m, t =  152.3 s, 3 targets simulated, 80340 patches, phase error 1.61 rad; Debris 1.62 -> 0.31 rad; 10 + 11 cued (365 s)
+  slice  4/20 x =  70.0 m, t =  153.6 s, 2 targets simulated, 80340 patches, phase error 2.16 rad; 9 + 9 cued (486 s)
+  slice  5/20 x =  90.0 m, t =  154.9 s, 2 targets simulated, 80340 patches, phase error 0.88 rad; Debris 0.85 -> 2.17 rad; 10 + 10 cued (608 s)
+  slice  6/20 x = 110.0 m, t =  156.3 s, 2 targets simulated, 80340 patches, phase error 1.56 rad; Debris 1.63 -> 1.47 rad; 8 + 9 cued (730 s)
+  slice  7/20 x = 130.0 m, t =  157.6 s, 1 targets simulated, 80340 patches, phase error 0.46 rad; 11 + 11 cued (853 s)
+  slice  8/20 x = 150.0 m, t =  158.9 s, 0 targets simulated, 80340 patches, phase error 1.14 rad; 9 + 9 cued (976 s)
+  slice  9/20 x = 170.0 m, t =  160.3 s, 0 targets simulated, 80340 patches, phase error 2.92 rad; 9 + 9 cued (1099 s)
+  slice 10/20 x = 190.0 m, t =  161.6 s, 0 targets simulated, 80340 patches, phase error 0.68 rad; 12 + 12 cued (1224 s)
+  slice 11/20 x = 210.0 m, t =  162.9 s, 1 targets simulated, 80340 patches, phase error 0.76 rad; 10 + 10 cued (1346 s)
+  slice 12/20 x = 230.0 m, t =  164.3 s, 3 targets simulated, 80340 patches, phase error 0.85 rad; 5 + 6 cued (1465 s)
+  slice 13/20 x = 250.0 m, t =  165.6 s, 4 targets simulated, 80340 patches, phase error 2.31 rad; Survivor 2.40 -> 0.28 rad; Vehicle 2.17 -> 0.14 rad; 10 + 10 cued (1586 s)
+  slice 14/20 x = 270.0 m, t =  166.9 s, 3 targets simulated, 80340 patches, phase error 3.29 rad; Survivor 3.28 -> 0.15 rad; 12 + 12 cued (1712 s)
+  slice 15/20 x = 290.0 m, t =  168.3 s, 1 targets simulated, 80340 patches, phase error 1.53 rad; 7 + 7 cued (1833 s)
+  slice 16/20 x = 310.0 m, t =  169.6 s, 0 targets simulated, 80340 patches, phase error 1.08 rad; 8 + 7 cued (1956 s)
+  slice 17/20 x = 330.0 m, t =  170.9 s, 0 targets simulated, 80340 patches, phase error 2.15 rad; 13 + 13 cued (2081 s)
+  slice 18/20 x = 350.0 m, t =  172.3 s, 0 targets simulated, 80340 patches, phase error 1.01 rad; 11 + 11 cued (2206 s)
+  slice 19/20 x = 370.0 m, t =  173.6 s, 0 targets simulated, 80340 patches, phase error 2.33 rad; 8 + 8 cued (2328 s)
+  slice 20/20 x = 390.0 m, t =  174.9 s, 0 targets simulated, 80340 patches, phase error 3.02 rad; 8 + 8 cued (2451 s)
+Mission 1 lane 5 saved (40.8 min).
+worker 1: 165.4 min so far
+Mission 3, lane 7 (k = 5, y = 136.4 m, heading +1): 389 x 4000 pixels, 20 slices, 8 autofocus blocks
+  slice  1/20 x =  10.0 m, t =  222.7 s, 0 targets simulated, 80340 patches, phase error 1.67 rad; 10 + 10 cued (123 s)
+  slice  2/20 x =  30.0 m, t =  224.1 s, 1 targets simulated, 80340 patches, phase error 1.48 rad; 5 + 5 cued (242 s)
+  slice  3/20 x =  50.0 m, t =  225.4 s, 1 targets simulated, 80340 patches, phase error 2.01 rad; Survivor 1.97 -> 0.17 rad; 10 + 9 cued (363 s)
+  slice  4/20 x =  70.0 m, t =  226.7 s, 2 targets simulated, 80340 patches, phase error 1.73 rad; 10 + 10 cued (485 s)
+  slice  5/20 x =  90.0 m, t =  228.1 s, 1 targets simulated, 80340 patches, phase error 1.91 rad; Debris 1.92 -> 1.24 rad; 7 + 6 cued (605 s)
+  slice  6/20 x = 110.0 m, t =  229.4 s, 1 targets simulated, 80340 patches, phase error 1.34 rad; 15 + 15 cued (730 s)
+  slice  7/20 x = 130.0 m, t =  230.7 s, 0 targets simulated, 80340 patches, phase error 0.15 rad; 13 + 13 cued (855 s)
+  slice  8/20 x = 150.0 m, t =  232.1 s, 0 targets simulated, 80340 patches, phase error 0.88 rad; 13 + 13 cued (980 s)
+  slice  9/20 x = 170.0 m, t =  233.4 s, 0 targets simulated, 80340 patches, phase error 0.58 rad; 5 + 5 cued (1099 s)
+  slice 10/20 x = 190.0 m, t =  234.7 s, 0 targets simulated, 80340 patches, phase error 2.45 rad; 8 + 8 cued (1219 s)
+  slice 11/20 x = 210.0 m, t =  236.1 s, 0 targets simulated, 80340 patches, phase error 0.68 rad; 10 + 10 cued (1341 s)
+  slice 12/20 x = 230.0 m, t =  237.4 s, 0 targets simulated, 80340 patches, phase error 1.01 rad; 10 + 10 cued (1463 s)
+  slice 13/20 x = 250.0 m, t =  238.7 s, 1 targets simulated, 80340 patches, phase error 1.31 rad; 8 + 8 cued (1581 s)
+  slice 14/20 x = 270.0 m, t =  240.1 s, 1 targets simulated, 80340 patches, phase error 0.76 rad; Vehicle 0.79 -> 0.09 rad; 11 + 11 cued (1701 s)
+  slice 15/20 x = 290.0 m, t =  241.4 s, 1 targets simulated, 80340 patches, phase error 0.98 rad; 7 + 7 cued (1815 s)
+  slice 16/20 x = 310.0 m, t =  242.7 s, 2 targets simulated, 80340 patches, phase error 2.68 rad; 13 + 13 cued (1938 s)
+  slice 17/20 x = 330.0 m, t =  244.1 s, 2 targets simulated, 80340 patches, phase error 1.10 rad; Vehicle 1.06 -> 0.07 rad; Debris 1.27 -> 1.70 rad; 9 + 8 cued (2052 s)
+  slice 18/20 x = 350.0 m, t =  245.4 s, 3 targets simulated, 80340 patches, phase error 2.06 rad; 12 + 12 cued (2175 s)
+  slice 19/20 x = 370.0 m, t =  246.7 s, 1 targets simulated, 80340 patches, phase error 1.98 rad; Survivor 2.02 -> 1.65 rad; 9 + 8 cued (2298 s)
+  slice 20/20 x = 390.0 m, t =  248.1 s, 1 targets simulated, 80340 patches, phase error 1.96 rad; 5 + 5 cued (2415 s)
+Mission 3 lane 7 saved (40.3 min).
+worker 1: 205.6 min so far
+Mission 5, lane 8 (k = 6, y = 180.0 m, heading -1): 389 x 4000 pixels, 20 slices, 8 autofocus blocks
+  slice  1/20 x =  10.0 m, t =  284.6 s, 0 targets simulated, 80340 patches, phase error 2.26 rad; 11 + 11 cued (96 s)
+  slice  2/20 x =  30.0 m, t =  283.3 s, 1 targets simulated, 80340 patches, phase error 3.64 rad; 13 + 13 cued (168 s)
+  slice  3/20 x =  50.0 m, t =  282.0 s, 2 targets simulated, 80340 patches, phase error 1.62 rad; Debris 1.63 -> 0.33 rad; 6 + 6 cued (235 s)
+  slice  4/20 x =  70.0 m, t =  280.6 s, 3 targets simulated, 80340 patches, phase error 2.62 rad; Survivor 2.76 -> 0.17 rad; Survivor 2.60 -> 0.26 rad; 9 + 9 cued (302 s)
+  slice  5/20 x =  90.0 m, t =  279.3 s, 2 targets simulated, 80340 patches, phase error 0.70 rad; 12 + 11 cued (370 s)
+  slice  6/20 x = 110.0 m, t =  278.0 s, 1 targets simulated, 80340 patches, phase error 1.30 rad; 13 + 13 cued (439 s)
+  slice  7/20 x = 130.0 m, t =  276.6 s, 1 targets simulated, 80340 patches, phase error 2.09 rad; Survivor 2.12 -> 0.08 rad; 8 + 7 cued (507 s)
+  slice  8/20 x = 150.0 m, t =  275.3 s, 1 targets simulated, 80340 patches, phase error 2.68 rad; 12 + 12 cued (576 s)
+  slice  9/20 x = 170.0 m, t =  274.0 s, 1 targets simulated, 80340 patches, phase error 0.69 rad; 11 + 11 cued (643 s)
+  slice 10/20 x = 190.0 m, t =  272.6 s, 2 targets simulated, 80340 patches, phase error 2.80 rad; Vehicle 2.81 -> 0.05 rad; 8 + 6 cued (709 s)
+  slice 11/20 x = 210.0 m, t =  271.3 s, 2 targets simulated, 80340 patches, phase error 1.89 rad; Debris 2.03 -> 0.27 rad; 11 + 10 cued (777 s)
+  slice 12/20 x = 230.0 m, t =  270.0 s, 1 targets simulated, 80340 patches, phase error 1.72 rad; 11 + 11 cued (845 s)
+  slice 13/20 x = 250.0 m, t =  268.6 s, 0 targets simulated, 80340 patches, phase error 1.30 rad; 10 + 10 cued (910 s)
+  slice 14/20 x = 270.0 m, t =  267.3 s, 1 targets simulated, 80340 patches, phase error 1.33 rad; 9 + 9 cued (974 s)
+  slice 15/20 x = 290.0 m, t =  266.0 s, 2 targets simulated, 80340 patches, phase error 0.59 rad; 12 + 13 cued (1039 s)
+  slice 16/20 x = 310.0 m, t =  264.6 s, 2 targets simulated, 80340 patches, phase error 1.86 rad; Debris 1.92 -> 1.48 rad; 4 + 4 cued (1102 s)
+  slice 17/20 x = 330.0 m, t =  263.3 s, 1 targets simulated, 80340 patches, phase error 1.80 rad; 12 + 12 cued (1167 s)
+  slice 18/20 x = 350.0 m, t =  262.0 s, 0 targets simulated, 80340 patches, phase error 0.56 rad; 10 + 9 cued (1232 s)
+  slice 19/20 x = 370.0 m, t =  260.6 s, 0 targets simulated, 80340 patches, phase error 3.97 rad; 2 + 2 cued (1294 s)
+  slice 20/20 x = 390.0 m, t =  259.3 s, 0 targets simulated, 80340 patches, phase error 1.51 rad; 5 + 5 cued (1356 s)
+Mission 5 lane 8 saved (22.6 min).
+worker 1: 228.2 min so far
+Mission 1, lane 1 (k = -1, y = -125.2 m, heading +1): 215 x 4000 pixels, 20 slices, 4 autofocus blocks
+  slice  1/20 x =  10.0 m, t =    3.3 s, 1 targets simulated, 52125 patches, phase error 0.98 rad; 2 + 2 cued (33 s)
+  slice  2/20 x =  30.0 m, t =    4.7 s, 1 targets simulated, 52125 patches, phase error 0.32 rad; 2 + 2 cued (66 s)
+  slice  3/20 x =  50.0 m, t =    6.0 s, 2 targets simulated, 52125 patches, phase error 1.53 rad; 4 + 4 cued (99 s)
+  slice  4/20 x =  70.0 m, t =    7.3 s, 1 targets simulated, 52125 patches, phase error 1.18 rad; Survivor 1.21 -> 0.20 rad; 4 + 3 cued (131 s)
+  slice  5/20 x =  90.0 m, t =    8.7 s, 1 targets simulated, 52125 patches, phase error 0.63 rad; 6 + 6 cued (161 s)
+  slice  6/20 x = 110.0 m, t =   10.0 s, 0 targets simulated, 52125 patches, phase error 1.31 rad; 2 + 2 cued (192 s)
+  slice  7/20 x = 130.0 m, t =   11.3 s, 1 targets simulated, 52125 patches, phase error 0.23 rad; 4 + 4 cued (223 s)
+  slice  8/20 x = 150.0 m, t =   12.7 s, 2 targets simulated, 52125 patches, phase error 1.44 rad; 7 + 7 cued (254 s)
+  slice  9/20 x = 170.0 m, t =   14.0 s, 2 targets simulated, 52125 patches, phase error 1.44 rad; Debris 1.45 -> 1.08 rad; 5 + 4 cued (284 s)
+  slice 10/20 x = 190.0 m, t =   15.3 s, 2 targets simulated, 52125 patches, phase error 1.06 rad; 5 + 5 cued (330 s)
+  slice 11/20 x = 210.0 m, t =   16.7 s, 1 targets simulated, 52125 patches, phase error 0.79 rad; 6 + 6 cued (383 s)
+  slice 12/20 x = 230.0 m, t =   18.0 s, 0 targets simulated, 52125 patches, phase error 0.38 rad; 4 + 4 cued (422 s)
+  slice 13/20 x = 250.0 m, t =   19.3 s, 0 targets simulated, 52125 patches, phase error 0.85 rad; 7 + 7 cued (453 s)
+  slice 14/20 x = 270.0 m, t =   20.7 s, 0 targets simulated, 52125 patches, phase error 1.46 rad; 8 + 8 cued (484 s)
+  slice 15/20 x = 290.0 m, t =   22.0 s, 0 targets simulated, 52125 patches, phase error 1.36 rad; 4 + 4 cued (515 s)
+  slice 16/20 x = 310.0 m, t =   23.3 s, 1 targets simulated, 52125 patches, phase error 0.51 rad; Vehicle 0.49 -> 0.10 rad; 4 + 3 cued (543 s)
+  slice 17/20 x = 330.0 m, t =   24.7 s, 1 targets simulated, 52125 patches, phase error 0.70 rad; 5 + 5 cued (573 s)
+  slice 18/20 x = 350.0 m, t =   26.0 s, 0 targets simulated, 52125 patches, phase error 1.57 rad; 4 + 5 cued (604 s)
+  slice 19/20 x = 370.0 m, t =   27.3 s, 0 targets simulated, 52125 patches, phase error 1.31 rad; 2 + 2 cued (634 s)
+  slice 20/20 x = 390.0 m, t =   28.7 s, 0 targets simulated, 52125 patches, phase error 1.40 rad; 5 + 5 cued (664 s)
+Mission 1 lane 1 saved (11.1 min).
+worker 1: 239.3 min so far
+worker 1 of 8 complete (239.3 min).

@@ -1,0 +1,26 @@
+# Local assistant settings and scratch files
+/.claude/
+/.codex/
+/tmp/
+
+# MATLAB editor and operating-system temporary files
+*.asv
+*.m~
+*.swp
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rebuildable LaTeX compiler files; keep source, bibliography and final PDFs
+/paper/manuscript/*.aux
+/paper/manuscript/*.log
+/paper/manuscript/*.blg
+/paper/manuscript/*.out
+/paper/manuscript/*.toc
+/paper/manuscript/*.fls
+/paper/manuscript/*.fdb_latexmk
+/paper/manuscript/*.synctex.gz
+/paper/**/*.aux
+/paper/**/*.log

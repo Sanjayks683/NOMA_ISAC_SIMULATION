@@ -1,0 +1,36 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+Mission 5: 20 targets, 4 passes, 155 s of flight, 0.140 km^2
+   1/20 Survivor at ( 79.9, 315.9) m, pass 4, t = 147.4 s, R = 144.8 m, path-error phase 1.25 rad -> AF residual [0.06 0.08 2.28] rad (49 s)
+   2/20 Survivor at ( 71.7, 256.9) m, pass 3, t =  89.7 s, R = 171.5 m, path-error phase 0.95 rad -> AF residual [0.09 0.17 0.33] rad (101 s)
+   3/20 Survivor at (326.7, 116.1) m, pass 2, t =  48.7 s, R = 121.3 m, path-error phase 1.16 rad -> AF residual [0.07 0.11 0.16] rad (144 s)
+   4/20 Survivor at (283.9, 249.2) m, pass 3, t = 103.9 s, R = 164.2 m, path-error phase 2.69 rad -> AF residual [0.09 0.18 1.53] rad (194 s)
+   5/20 Survivor at (265.7,  38.5) m, pass 1, t =  20.4 s, R = 130.1 m, path-error phase 2.05 rad -> AF residual [0.08 0.13 0.2] rad (237 s)
+   6/20 Survivor at (211.8, 232.4) m, pass 3, t =  99.1 s, R = 148.2 m, path-error phase 3.54 rad -> AF residual [0.04 0.07 0.14] rad (291 s)
+   7/20 Survivor at (227.8, 152.9) m, pass 2, t =  55.3 s, R = 155.5 m, path-error phase 1.53 rad -> AF residual [0.1 0.26 4.04] rad (348 s)
+   8/20 Survivor at (139.0, 334.5) m, pass 4, t = 143.5 s, R = 162.4 m, path-error phase 0.91 rad -> AF residual [0.05 0.07 2.93] rad (409 s)
+   9/20 Vehicle  at (346.1,  54.2) m, pass 1, t =  25.7 s, R = 144.7 m, path-error phase 0.49 rad -> AF residual [0.02 0.03 0.06] rad (462 s)
+  10/20 Vehicle  at (186.6, 316.3) m, pass 4, t = 140.3 s, R = 145.1 m, path-error phase 0.57 rad -> AF residual [0.04 0.07 0.12] rad (514 s)
+  11/20 Vehicle  at (105.1, 169.1) m, pass 2, t =  63.5 s, R = 171.0 m, path-error phase 2.42 rad -> AF residual [0.04 0.07 0.14] rad (571 s)
+  12/20 Vehicle  at (186.0,  28.1) m, pass 1, t =  15.1 s, R = 120.6 m, path-error phase 1.15 rad -> AF residual [0.03 0.05 0.08] rad (617 s)
+  13/20 Debris   at ( 27.9, 172.9) m, pass 2, t =  68.6 s, R = 174.6 m, path-error phase 1.06 rad -> AF residual [0.17 1.35 2.74] rad (672 s)
+  14/20 Debris   at ( 47.7, 300.8) m, pass 4, t = 149.6 s, R = 130.7 m, path-error phase 0.64 rad -> AF residual [0.19 1.56 1.73] rad (718 s)
+  15/20 Debris   at (258.5, 166.1) m, pass 2, t =  53.2 s, R = 168.1 m, path-error phase 0.62 rad -> AF residual [0.11 0.22 2.7] rad (771 s)
+  16/20 Debris   at (306.5, 329.8) m, pass 4, t = 132.3 s, R = 157.9 m, path-error phase 2.19 rad -> AF residual [1.61 2.99 3.23] rad (823 s)
+  17/20 Debris   at (145.0, 204.7) m, pass 3, t =  94.6 s, R = 122.6 m, path-error phase 1.03 rad -> AF residual [0.15 2.46 1.15] rad (877 s)
+  18/20 Debris   at (385.9,  58.1) m, pass 1, t =  28.4 s, R = 148.4 m, path-error phase 2.73 rad -> AF residual [0.14 2.81 4.54] rad (934 s)
+  19/20 Debris   at (213.7, 268.7) m, pass 4, t = 138.5 s, R = 101.8 m, path-error phase 1.74 rad -> AF residual [0.05 1.68 2.58] rad (980 s)
+  20/20 Debris   at (382.6,  29.4) m, pass 1, t =  28.2 s, R = 121.7 m, path-error phase 1.99 rad -> AF residual [0.14 0.44 3.81] rad (1029 s)
+search_mission(5) complete (17.2 min).

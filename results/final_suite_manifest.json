@@ -1,0 +1,1081 @@
+{
+    "status":  "complete",
+    "started_utc":  "2026-10-15T13:02:32.9706982Z",
+    "updated_utc":  "2026-10-16T04:58:30.1742189Z",
+    "controller_pid":  62796,
+    "stage":  9,
+    "message":  "All studies regenerated and validated; final datasets published.",
+    "job_count":  67,
+    "completed_jobs":  67,
+    "max_workers":  8,
+    "run_dir":  "C:\\Users\\Slegion\\AppData\\Local\\Temp\\noma_isac_final_20261015_183232_62796",
+    "jobs":  [
+                 {
+                     "name":  "regression",
+                     "stage":  0,
+                     "status":  "complete",
+                     "pid":  56624,
+                     "started_utc":  "2026-10-15T13:02:33.0214570Z",
+                     "finished_utc":  "2026-10-15T13:03:13.0640108Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\regression.txt",
+                     "expression":  "run_tests"
+                 },
+                 {
+                     "name":  "main",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  2132,
+                     "started_utc":  "2026-10-15T13:03:13.0994176Z",
+                     "finished_utc":  "2026-10-15T14:46:35.5437560Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\main.txt",
+                     "expression":  "main_simulation"
+                 },
+                 {
+                     "name":  "clutter",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  42040,
+                     "started_utc":  "2026-10-15T13:03:13.1042619Z",
+                     "finished_utc":  "2026-10-15T13:29:34.9893506Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\clutter.txt",
+                     "expression":  "clutter_study"
+                 },
+                 {
+                     "name":  "window",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  40436,
+                     "started_utc":  "2026-10-15T13:03:13.1251327Z",
+                     "finished_utc":  "2026-10-15T13:51:41.7063388Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\window.txt",
+                     "expression":  "window_study"
+                 },
+                 {
+                     "name":  "impairments",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  47192,
+                     "started_utc":  "2026-10-15T13:03:13.1400782Z",
+                     "finished_utc":  "2026-10-15T13:43:11.0329407Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\impairments.txt",
+                     "expression":  "impairment_study"
+                 },
+                 {
+                     "name":  "rsma",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  54016,
+                     "started_utc":  "2026-10-15T13:03:13.1560553Z",
+                     "finished_utc":  "2026-10-15T13:03:58.2634609Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rsma.txt",
+                     "expression":  "rsma_miso_study(parameters_config())"
+                 },
+                 {
+                     "name":  "sar_model_check",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  59252,
+                     "started_utc":  "2026-10-15T13:03:13.1667807Z",
+                     "finished_utc":  "2026-10-15T13:04:18.3314876Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\sar_model_check.txt",
+                     "expression":  "sar_model_check"
+                 },
+                 {
+                     "name":  "link_flat",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  25696,
+                     "started_utc":  "2026-10-15T13:03:13.1803547Z",
+                     "finished_utc":  "2026-10-15T13:50:11.5781031Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\link_flat.txt",
+                     "expression":  "link_study(\u0027flat\u0027)"
+                 },
+                 {
+                     "name":  "link_multipath",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  12348,
+                     "started_utc":  "2026-10-15T13:03:13.1943255Z",
+                     "finished_utc":  "2026-10-15T13:38:05.6944872Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\link_multipath.txt",
+                     "expression":  "link_study(\u0027multipath\u0027)"
+                 },
+                 {
+                     "name":  "link_iterflat",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  58272,
+                     "started_utc":  "2026-10-15T13:04:03.3067442Z",
+                     "finished_utc":  "2026-10-15T13:35:50.5303521Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\link_iterflat.txt",
+                     "expression":  "link_study(\u0027iterflat\u0027)"
+                 },
+                 {
+                     "name":  "link_itermultipath",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  42176,
+                     "started_utc":  "2026-10-15T13:04:23.3641707Z",
+                     "finished_utc":  "2026-10-15T13:34:45.4258798Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\link_itermultipath.txt",
+                     "expression":  "link_study(\u0027itermultipath\u0027)"
+                 },
+                 {
+                     "name":  "link_sensing",
+                     "stage":  1,
+                     "status":  "complete",
+                     "pid":  28932,
+                     "started_utc":  "2026-10-15T13:29:40.0486350Z",
+                     "finished_utc":  "2026-10-15T13:32:30.2399156Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\link_sensing.txt",
+                     "expression":  "link_study(\u0027sensing\u0027)"
+                 },
+                 {
+                     "name":  "sar_1",
+                     "stage":  2,
+                     "status":  "complete",
+                     "pid":  57944,
+                     "started_utc":  "2026-10-15T14:46:35.5643311Z",
+                     "finished_utc":  "2026-10-15T15:52:40.6495818Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\sar_1.txt",
+                     "expression":  "sar_study(1)"
+                 },
+                 {
+                     "name":  "sar_2",
+                     "stage":  2,
+                     "status":  "complete",
+                     "pid":  33240,
+                     "started_utc":  "2026-10-15T14:46:35.5863953Z",
+                     "finished_utc":  "2026-10-15T15:47:00.1961890Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\sar_2.txt",
+                     "expression":  "sar_study(2)"
+                 },
+                 {
+                     "name":  "sar_3",
+                     "stage":  2,
+                     "status":  "complete",
+                     "pid":  67972,
+                     "started_utc":  "2026-10-15T14:46:35.6026182Z",
+                     "finished_utc":  "2026-10-15T15:55:20.8237790Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\sar_3.txt",
+                     "expression":  "sar_study(3)"
+                 },
+                 {
+                     "name":  "sar_4",
+                     "stage":  2,
+                     "status":  "complete",
+                     "pid":  60752,
+                     "started_utc":  "2026-10-15T14:46:35.6161424Z",
+                     "finished_utc":  "2026-10-15T15:52:00.5963223Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\sar_4.txt",
+                     "expression":  "sar_study(4)"
+                 },
+                 {
+                     "name":  "sar_5",
+                     "stage":  2,
+                     "status":  "complete",
+                     "pid":  65468,
+                     "started_utc":  "2026-10-15T14:46:35.6329560Z",
+                     "finished_utc":  "2026-10-15T15:46:20.1297745Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\sar_5.txt",
+                     "expression":  "sar_study(5)"
+                 },
+                 {
+                     "name":  "sar_6",
+                     "stage":  2,
+                     "status":  "complete",
+                     "pid":  64456,
+                     "started_utc":  "2026-10-15T14:46:35.6468026Z",
+                     "finished_utc":  "2026-10-15T15:57:56.0453175Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\sar_6.txt",
+                     "expression":  "sar_study(6)"
+                 },
+                 {
+                     "name":  "mission_1",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  19440,
+                     "started_utc":  "2026-10-15T15:57:56.3273634Z",
+                     "finished_utc":  "2026-10-15T16:15:18.1211372Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\mission_1.txt",
+                     "expression":  "search_mission(1)"
+                 },
+                 {
+                     "name":  "mission_2",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  38952,
+                     "started_utc":  "2026-10-15T15:57:56.3401847Z",
+                     "finished_utc":  "2026-10-15T16:14:47.9887801Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\mission_2.txt",
+                     "expression":  "search_mission(2)"
+                 },
+                 {
+                     "name":  "mission_3",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  27904,
+                     "started_utc":  "2026-10-15T15:57:56.3541075Z",
+                     "finished_utc":  "2026-10-15T16:15:23.1656266Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\mission_3.txt",
+                     "expression":  "search_mission(3)"
+                 },
+                 {
+                     "name":  "mission_4",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  57532,
+                     "started_utc":  "2026-10-15T15:57:56.3747196Z",
+                     "finished_utc":  "2026-10-15T16:15:03.0566348Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\mission_4.txt",
+                     "expression":  "search_mission(4)"
+                 },
+                 {
+                     "name":  "mission_5",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  66984,
+                     "started_utc":  "2026-10-15T15:57:56.3897641Z",
+                     "finished_utc":  "2026-10-15T16:15:28.2631174Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\mission_5.txt",
+                     "expression":  "search_mission(5)"
+                 },
+                 {
+                     "name":  "mission_6",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  25104,
+                     "started_utc":  "2026-10-15T15:57:56.4118626Z",
+                     "finished_utc":  "2026-10-15T16:15:23.1842015Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\mission_6.txt",
+                     "expression":  "search_mission(6)"
+                 },
+                 {
+                     "name":  "burial",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  63184,
+                     "started_utc":  "2026-10-15T15:57:56.4300203Z",
+                     "finished_utc":  "2026-10-15T17:55:40.6603377Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\burial.txt",
+                     "expression":  "buried_survivor_study(parameters_config())"
+                 },
+                 {
+                     "name":  "channel",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  60228,
+                     "started_utc":  "2026-10-15T15:57:56.4398136Z",
+                     "finished_utc":  "2026-10-15T15:58:21.4978942Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\channel.txt",
+                     "expression":  "a2g_channel_study(parameters_config())"
+                 },
+                 {
+                     "name":  "headline_101",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  55408,
+                     "started_utc":  "2026-10-15T15:58:26.5407847Z",
+                     "finished_utc":  "2026-10-15T16:08:02.3634032Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_101.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,101)"
+                 },
+                 {
+                     "name":  "headline_102",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  19428,
+                     "started_utc":  "2026-10-15T16:08:07.4195658Z",
+                     "finished_utc":  "2026-10-15T16:18:33.6460826Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_102.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,102)"
+                 },
+                 {
+                     "name":  "headline_103",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  65000,
+                     "started_utc":  "2026-10-15T16:14:53.0435132Z",
+                     "finished_utc":  "2026-10-15T16:23:04.0473297Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_103.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,103)"
+                 },
+                 {
+                     "name":  "headline_104",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  12212,
+                     "started_utc":  "2026-10-15T16:15:08.1035969Z",
+                     "finished_utc":  "2026-10-15T16:23:09.0937726Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_104.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,104)"
+                 },
+                 {
+                     "name":  "headline_105",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  27832,
+                     "started_utc":  "2026-10-15T16:15:23.1586455Z",
+                     "finished_utc":  "2026-10-15T16:23:09.1113786Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_105.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,105)"
+                 },
+                 {
+                     "name":  "headline_106",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  25928,
+                     "started_utc":  "2026-10-15T16:15:28.2313041Z",
+                     "finished_utc":  "2026-10-15T16:23:24.1956658Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_106.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,106)"
+                 },
+                 {
+                     "name":  "headline_107",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  34748,
+                     "started_utc":  "2026-10-15T16:15:28.2555745Z",
+                     "finished_utc":  "2026-10-15T16:23:24.2041244Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_107.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,107)"
+                 },
+                 {
+                     "name":  "headline_108",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  30944,
+                     "started_utc":  "2026-10-15T16:15:33.3153892Z",
+                     "finished_utc":  "2026-10-15T16:23:24.2176303Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_108.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,108)"
+                 },
+                 {
+                     "name":  "headline_109",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  28084,
+                     "started_utc":  "2026-10-15T16:18:38.6941632Z",
+                     "finished_utc":  "2026-10-15T16:25:14.3521708Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_109.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,109)"
+                 },
+                 {
+                     "name":  "headline_110",
+                     "stage":  3,
+                     "status":  "complete",
+                     "pid":  10376,
+                     "started_utc":  "2026-10-15T16:23:09.0857680Z",
+                     "finished_utc":  "2026-10-15T16:27:54.5266836Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_110.txt",
+                     "expression":  "headline_uncertainty(\u0027run\u0027,110)"
+                 },
+                 {
+                     "name":  "strip_1",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  30784,
+                     "started_utc":  "2026-10-15T17:55:40.7582882Z",
+                     "finished_utc":  "2026-10-15T21:55:38.1055866Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_1.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,1,8)"
+                 },
+                 {
+                     "name":  "strip_2",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  41736,
+                     "started_utc":  "2026-10-15T17:55:40.7731085Z",
+                     "finished_utc":  "2026-10-15T21:43:22.1783275Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_2.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,2,8)"
+                 },
+                 {
+                     "name":  "strip_3",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  55840,
+                     "started_utc":  "2026-10-15T17:55:40.7833549Z",
+                     "finished_utc":  "2026-10-15T21:35:11.5429647Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_3.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,3,8)"
+                 },
+                 {
+                     "name":  "strip_4",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  28880,
+                     "started_utc":  "2026-10-15T17:55:40.8053215Z",
+                     "finished_utc":  "2026-10-15T21:46:47.4350366Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_4.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,4,8)"
+                 },
+                 {
+                     "name":  "strip_5",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  68936,
+                     "started_utc":  "2026-10-15T17:55:40.8242818Z",
+                     "finished_utc":  "2026-10-15T21:46:37.4162306Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_5.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,5,8)"
+                 },
+                 {
+                     "name":  "strip_6",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  67268,
+                     "started_utc":  "2026-10-15T17:55:40.8396934Z",
+                     "finished_utc":  "2026-10-15T21:46:37.4207659Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_6.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,6,8)"
+                 },
+                 {
+                     "name":  "strip_7",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  16740,
+                     "started_utc":  "2026-10-15T17:55:40.8573098Z",
+                     "finished_utc":  "2026-10-15T21:20:50.3138877Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_7.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,7,8)"
+                 },
+                 {
+                     "name":  "strip_8",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  54788,
+                     "started_utc":  "2026-10-15T17:55:40.8753998Z",
+                     "finished_utc":  "2026-10-15T21:24:35.7058590Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_8.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,8,8)"
+                 },
+                 {
+                     "name":  "mission_analysis",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  65576,
+                     "started_utc":  "2026-10-15T21:20:55.3626056Z",
+                     "finished_utc":  "2026-10-15T21:21:15.3865114Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\mission_analysis.txt",
+                     "expression":  "search_mission(\u0027analyze\u0027)"
+                 },
+                 {
+                     "name":  "strip_guard",
+                     "stage":  4,
+                     "status":  "complete",
+                     "pid":  25528,
+                     "started_utc":  "2026-10-15T21:21:20.4315113Z",
+                     "finished_utc":  "2026-10-15T21:22:20.5227349Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_guard.txt",
+                     "expression":  "strip_mission(\u0027guard\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_1",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  28828,
+                     "started_utc":  "2026-10-15T21:55:38.1159042Z",
+                     "finished_utc":  "2026-10-16T02:28:47.6188076Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_1.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,1,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_2",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  62408,
+                     "started_utc":  "2026-10-15T21:55:38.1306425Z",
+                     "finished_utc":  "2026-10-16T02:27:32.5056710Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_2.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,2,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_3",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  67564,
+                     "started_utc":  "2026-10-15T21:55:38.1421382Z",
+                     "finished_utc":  "2026-10-16T02:13:16.3701001Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_3.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,3,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_4",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  37236,
+                     "started_utc":  "2026-10-15T21:55:38.1570331Z",
+                     "finished_utc":  "2026-10-16T02:13:06.3484589Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_4.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,4,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_5",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  56900,
+                     "started_utc":  "2026-10-15T21:55:38.1694139Z",
+                     "finished_utc":  "2026-10-16T02:04:50.7681477Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_5.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,5,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_6",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  42060,
+                     "started_utc":  "2026-10-15T21:55:38.1831881Z",
+                     "finished_utc":  "2026-10-16T02:07:35.9620964Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_6.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,6,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_7",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  40428,
+                     "started_utc":  "2026-10-15T21:55:38.1963162Z",
+                     "finished_utc":  "2026-10-16T01:40:28.9125571Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_7.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,7,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_8",
+                     "stage":  5,
+                     "status":  "complete",
+                     "pid":  40448,
+                     "started_utc":  "2026-10-15T21:55:38.2116349Z",
+                     "finished_utc":  "2026-10-16T01:43:19.1519517Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_8.txt",
+                     "expression":  "strip_mission(\u0027run\u0027,8,8,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "rubble_1",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  27536,
+                     "started_utc":  "2026-10-16T02:28:47.7220282Z",
+                     "finished_utc":  "2026-10-16T04:45:32.7795582Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_1.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,1,8)"
+                 },
+                 {
+                     "name":  "rubble_2",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  57500,
+                     "started_utc":  "2026-10-16T02:28:47.7423655Z",
+                     "finished_utc":  "2026-10-16T04:45:02.7278756Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_2.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,2,8)"
+                 },
+                 {
+                     "name":  "rubble_3",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  67708,
+                     "started_utc":  "2026-10-16T02:28:47.7631710Z",
+                     "finished_utc":  "2026-10-16T04:37:12.1596052Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_3.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,3,8)"
+                 },
+                 {
+                     "name":  "rubble_4",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  45192,
+                     "started_utc":  "2026-10-16T02:28:47.7821974Z",
+                     "finished_utc":  "2026-10-16T04:50:28.2301680Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_4.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,4,8)"
+                 },
+                 {
+                     "name":  "rubble_5",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  29900,
+                     "started_utc":  "2026-10-16T02:28:47.7994135Z",
+                     "finished_utc":  "2026-10-16T04:46:12.9093300Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_5.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,5,8)"
+                 },
+                 {
+                     "name":  "rubble_6",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  12380,
+                     "started_utc":  "2026-10-16T02:28:47.8132877Z",
+                     "finished_utc":  "2026-10-16T04:49:23.1490900Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_6.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,6,8)"
+                 },
+                 {
+                     "name":  "rubble_7",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  59908,
+                     "started_utc":  "2026-10-16T02:28:47.8334897Z",
+                     "finished_utc":  "2026-10-16T04:34:26.9521138Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_7.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,7,8)"
+                 },
+                 {
+                     "name":  "rubble_8",
+                     "stage":  6,
+                     "status":  "complete",
+                     "pid":  17368,
+                     "started_utc":  "2026-10-16T02:28:47.8461157Z",
+                     "finished_utc":  "2026-10-16T04:50:48.2598455Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_8.txt",
+                     "expression":  "rubble_study(\u0027run\u0027,8,8)"
+                 },
+                 {
+                     "name":  "strip_analysis",
+                     "stage":  7,
+                     "status":  "complete",
+                     "pid":  43588,
+                     "started_utc":  "2026-10-16T04:50:48.2795851Z",
+                     "finished_utc":  "2026-10-16T04:53:53.6101997Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_analysis.txt",
+                     "expression":  "strip_mission(\u0027analyze\u0027)"
+                 },
+                 {
+                     "name":  "strip_K_analysis",
+                     "stage":  7,
+                     "status":  "complete",
+                     "pid":  3200,
+                     "started_utc":  "2026-10-16T04:50:48.3062565Z",
+                     "finished_utc":  "2026-10-16T04:53:53.6178291Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\strip_K_analysis.txt",
+                     "expression":  "strip_mission(\u0027analyze\u0027,\u0027K\u0027)"
+                 },
+                 {
+                     "name":  "rubble_analysis",
+                     "stage":  7,
+                     "status":  "complete",
+                     "pid":  61016,
+                     "started_utc":  "2026-10-16T04:50:48.3230188Z",
+                     "finished_utc":  "2026-10-16T04:55:18.7500742Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\rubble_analysis.txt",
+                     "expression":  "rubble_study(\u0027analyze\u0027); rubble_study(\u0027terrain\u0027)"
+                 },
+                 {
+                     "name":  "headline_analysis",
+                     "stage":  7,
+                     "status":  "complete",
+                     "pid":  68360,
+                     "started_utc":  "2026-10-16T04:50:48.3461878Z",
+                     "finished_utc":  "2026-10-16T04:51:08.3831246Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\headline_analysis.txt",
+                     "expression":  "headline_uncertainty(\u0027analyze\u0027)"
+                 },
+                 {
+                     "name":  "final_validation",
+                     "stage":  8,
+                     "status":  "complete",
+                     "pid":  19476,
+                     "started_utc":  "2026-10-16T04:55:18.7711957Z",
+                     "finished_utc":  "2026-10-16T04:58:29.0470990Z",
+                     "exit_code":  0,
+                     "log":  "S:\\NOMA_ISAC_SIMULATION\\results\\final_suite_logs\\final_validation.txt",
+                     "expression":  "run_tests; paper_metrics; plot_studies(\u0027all\u0027); d=dir(\u0027*.m\u0027); for k=1:numel(d), m=checkcode(d(k).name,\u0027-id\u0027); assert(~any(strcmp({m.id},\u0027SYNER\u0027)),\u0027Syntax error in %s\u0027,d(k).name); end"
+                 }
+             ],
+    "source_hashes":  [
+                          {
+                              "file":  "a2g_channel_study.m",
+                              "sha256":  "17BAC6ADFD00D567A213E328D94F9FC02D2D4079749EC62E26E128862922E1AF"
+                          },
+                          {
+                              "file":  "afdm_matrix.m",
+                              "sha256":  "90C9E0E4FF701DD640E8B034865CB6C31B014CB97FCBB41EF93A8941BC7AB3D5"
+                          },
+                          {
+                              "file":  "analytic_ber.m",
+                              "sha256":  "223FE072F456CEBEEAF9D5BE41AF9E0D728075A450F5160980554B93977027C5"
+                          },
+                          {
+                              "file":  "array_steering.m",
+                              "sha256":  "E0B12FBA1D213346BD01948211B805A2696D28B038327E7497B876FBC0E0F6DD"
+                          },
+                          {
+                              "file":  "associate_detections.m",
+                              "sha256":  "2B651360CC4DCDE191713EEE45A33A0BD6C9B3CBAECF670ACB2265D68FF7399F"
+                          },
+                          {
+                              "file":  "beam_gain.m",
+                              "sha256":  "40FD8C9950E4496145144A17B406311E4B45A59DD4E3C475D3E65FCFDF84B5D5"
+                          },
+                          {
+                              "file":  "buried_survivor_study.m",
+                              "sha256":  "6AA8A589B261EF24BB903C7778EFD6272C9D66FCF7F6BA6B0DA2BFB9E7CBC347"
+                          },
+                          {
+                              "file":  "cache_fingerprint.m",
+                              "sha256":  "0643634F55F4F0A9784635812AFD8D46465EDC9324A981BBC3A6E92D7899BF63"
+                          },
+                          {
+                              "file":  "cache_matches.m",
+                              "sha256":  "34A22423682A9C6CBF1101F250D87F149AE2618181E42644127244DC72150C34"
+                          },
+                          {
+                              "file":  "cfar_calibrate.m",
+                              "sha256":  "43B61B9D17A56923AFCBE558470A6D27EB2085576EE4CA6B21D1CF919FFE5EAB"
+                          },
+                          {
+                              "file":  "channel_decode.m",
+                              "sha256":  "09DB2363B475ECA97BB87BE360638571E6DD9000DC0DED2EC91D5331E5AB4429"
+                          },
+                          {
+                              "file":  "channel_encode.m",
+                              "sha256":  "94ED42043763A93D339A70B1FCD3BE8AD72836AB5B5C4574D9067CF738E06B59"
+                          },
+                          {
+                              "file":  "clutter_study.m",
+                              "sha256":  "DD12A8A55CCC2A49B0609AD3403879D64A10E2358D0E0CE393B9534677CA1496"
+                          },
+                          {
+                              "file":  "coded_receivers.m",
+                              "sha256":  "E4F56EE71A88A01CDE3B25216E8A7C9E916A686A3AFBE9BD8DDA3E61DAF14F12"
+                          },
+                          {
+                              "file":  "comm_operating_point.m",
+                              "sha256":  "4F1F43ABA1D50D40BA7A1FE12E0BC01D2DE3092BEE8AE13D4A6AA9F4EAE1779B"
+                          },
+                          {
+                              "file":  "comm_sweep.m",
+                              "sha256":  "B6FD37259128D0D1FC31943391E24F5C2DE91C59E6A1339CD33B7A84A7CD4569"
+                          },
+                          {
+                              "file":  "conv_trellis.m",
+                              "sha256":  "80D87EB9AA65C42122B5BFBC50FEF3D56F181427F6EB379ABA52A74818EA6481"
+                          },
+                          {
+                              "file":  "cw_to_stream.m",
+                              "sha256":  "D759E17CBF61EF1828628922D3B04AC76534CBFA87F700BC160E0F204131F3E1"
+                          },
+                          {
+                              "file":  "dashboard_visualizer.m",
+                              "sha256":  "511A03C4A7D02B16C9B8A77F2068CF4659638964972EDC1F2D6F21D3F9F833A3"
+                          },
+                          {
+                              "file":  "export_figures.m",
+                              "sha256":  "599974B0E984BD183BCCAD42B13B7242E855E74C26E85942E5C962D2413F8A97"
+                          },
+                          {
+                              "file":  "ground_position.m",
+                              "sha256":  "C9EC8B3E0739D7827167087B4243D818696D0D09951F53ED4CDE4341B3AD6581"
+                          },
+                          {
+                              "file":  "h_rows.m",
+                              "sha256":  "7CD5470A5595C6A0C683403C35CD27FE83658A4020ADBA1C274A7AFE16A60325"
+                          },
+                          {
+                              "file":  "headline_uncertainty.m",
+                              "sha256":  "A5FAF21682D9AB0F845D890F36C78E13AC99EC66A60AE416B75252EE70CF8B32"
+                          },
+                          {
+                              "file":  "impairment_study.m",
+                              "sha256":  "EC6ACC31C564E0978BD920C2EA970F45AF95C36264B8862B97718FB2DCF1CB38"
+                          },
+                          {
+                              "file":  "jakes_process.m",
+                              "sha256":  "F76400A718918309BFEED7B14696EC691684568600A9043A2500D71EF3353EEF"
+                          },
+                          {
+                              "file":  "ldpc_code.m",
+                              "sha256":  "1FEE4CFAF7C26D87646FBC1BF72CE301F27894398F55F40A46AD1BD56527AD53"
+                          },
+                          {
+                              "file":  "ldpc_decode.m",
+                              "sha256":  "FC5DD4D8B4349C875CD7FE667EC0596A62CC904BD2A5851CC104773DC6327C85"
+                          },
+                          {
+                              "file":  "ldpc_encode.m",
+                              "sha256":  "7725F36DA440EBF5FCB7395155991DF60CE9D19E205EF76940FFF3B9AA20A3F1"
+                          },
+                          {
+                              "file":  "link_noise_power.m",
+                              "sha256":  "B6515A81FB9D3972D35CA18D1B27D9B9776346318ABB9130C3355010E70824F2"
+                          },
+                          {
+                              "file":  "link_outage.m",
+                              "sha256":  "C443ABD8CE3127CE10EA2188E35348760481B4916B563A15A8AA28D83BBE208C"
+                          },
+                          {
+                              "file":  "link_study.m",
+                              "sha256":  "41FF807D29536B8F703C4C58DAC7F367BAED90B5113DA6428D02DC645D15EBF1"
+                          },
+                          {
+                              "file":  "main_simulation.m",
+                              "sha256":  "9DE2B88D031F92E94CD0E16D05F79441DFE349B14D312EAA0C054BF6DA9798D0"
+                          },
+                          {
+                              "file":  "noma_rate_study.m",
+                              "sha256":  "8501D48728C5D433841E33D148E0FC63A37935D59A8980A52BB890CAA2D274A0"
+                          },
+                          {
+                              "file":  "ofdm_demod_ls.m",
+                              "sha256":  "7DC00849CAB61B1DCCBC4115B5B9CF5178ECDC6FAF6815C12BDBFD737FD4A7D7"
+                          },
+                          {
+                              "file":  "pa_grid.m",
+                              "sha256":  "7BAE157DEF633934C07EF4A264162AA32A8487D210F44A7B9DF41E451A79B571"
+                          },
+                          {
+                              "file":  "pa_model.m",
+                              "sha256":  "1D914018DE4EB343025471EC19A25D67867309575404E6A6EF76E6320BC7C8F0"
+                          },
+                          {
+                              "file":  "paper_figures.m",
+                              "sha256":  "94D17965913449AAA5CE07BF9E02F9D35BDA8A0930B8841933990700D645CC3B"
+                          },
+                          {
+                              "file":  "paper_metrics.m",
+                              "sha256":  "5AB3D6BE38E7EB731E00B7DC078B71A771494CE47E5EE8F99818276CD67524AC"
+                          },
+                          {
+                              "file":  "paper_tables.m",
+                              "sha256":  "4C30CF27B764A7334026245E8210BA89F4E6EE6CFC34525614428A9213961080"
+                          },
+                          {
+                              "file":  "parameters_config.m",
+                              "sha256":  "29B3CD1DCEF96EC3CECA56A69BBD8D97F929FC31759839B934F371C350B03652"
+                          },
+                          {
+                              "file":  "phase_noise.m",
+                              "sha256":  "CADC468CB108E02A2D3B1F6BBC0B4EC300DBE4E8CE8B618E6CEDC7F037EF03B1"
+                          },
+                          {
+                              "file":  "phase1_waveform.m",
+                              "sha256":  "754EA67262F79D7EFE44B8282F8FC1A8C4975BFB8D45B0F01AE4D7EC2D5D132A"
+                          },
+                          {
+                              "file":  "phase2_a2g_channel.m",
+                              "sha256":  "FD68D9410631021211106C6F3D6D7F2C6164CD34C734FF3B8168881CC6AAD352"
+                          },
+                          {
+                              "file":  "phase3_sic_decoder.m",
+                              "sha256":  "0B1CF98C832AF79185DC285FA25A0EDBFE9B2B997263662C2B5D3CDE13015C8F"
+                          },
+                          {
+                              "file":  "phase4_radar_processor.m",
+                              "sha256":  "99E3588C782D63762460C0FD5690526458F58F32E6B9A9035C1DF1B511D9DFB6"
+                          },
+                          {
+                              "file":  "phase5_benchmarking.m",
+                              "sha256":  "89D095CF1B59CA74DD751103082E0A649E79BCAA6FF37382CCC61D65E9A01977"
+                          },
+                          {
+                              "file":  "plot_saved_results.m",
+                              "sha256":  "2259717F9577559CA5232F226CBDDCE3E1C6B62340C7FFA3E503E418B94F5ED7"
+                          },
+                          {
+                              "file":  "plot_studies.m",
+                              "sha256":  "CFDEC13B31EF57C07FABF3FD4F0E9FFFCAD158EE30A1609D708909B2277123AD"
+                          },
+                          {
+                              "file":  "qam_demodulate.m",
+                              "sha256":  "B71453AC186EC2C449F1F712A0576C2BAABE577AC7E35A7A410C1747B790961D"
+                          },
+                          {
+                              "file":  "qam_llr.m",
+                              "sha256":  "D94EE1829333931656C504BD7157BCFC362BAD1A7122C2A4BBB3BC0531C75551"
+                          },
+                          {
+                              "file":  "qam_modulate.m",
+                              "sha256":  "26E2C72D9B40F04B9CD7743D644030A539B756FA25973AC0EE77F769A2E93990"
+                          },
+                          {
+                              "file":  "radar_clutter.m",
+                              "sha256":  "1E1AA63F0D6F91DD90F6E56A03D2926FAD28E8A2FF81BA3E4829E469281199A8"
+                          },
+                          {
+                              "file":  "radar_echo.m",
+                              "sha256":  "F995C3C45358F5CC214BC1428DF32D0C432ED0884CFF52FE68808C5A891F12F8"
+                          },
+                          {
+                              "file":  "radar_frame.m",
+                              "sha256":  "75084C3CA0F0D35356E18F99873C9A8BD88820BF552AEAFA7DCCF485AF08A84E"
+                          },
+                          {
+                              "file":  "radar_noise.m",
+                              "sha256":  "A39342F5E30669093C77D340E82596FA4BF9252CAF2214F7DC0DDAB239262D27"
+                          },
+                          {
+                              "file":  "radar_si.m",
+                              "sha256":  "D334D851BA78375A3C81CC64420DE54BDFAE68D1393017312CC5A167EFB1FC32"
+                          },
+                          {
+                              "file":  "radar_snr.m",
+                              "sha256":  "1D6FCB660B2BAA98A77893A3A93A372FCB915D0E6E9BA4A219A128DCCCEAF143"
+                          },
+                          {
+                              "file":  "reproducibility_seed.m",
+                              "sha256":  "1318775E127A6EDC14D6F69D3DA5D2E21EF2B69F0FDD6FE3942B104015F7CBDE"
+                          },
+                          {
+                              "file":  "rsma_miso_study.m",
+                              "sha256":  "42A7C8910D05B01B87790400700EEE2FED9C7AC6DBB57A373C123A7C1A1BE03E"
+                          },
+                          {
+                              "file":  "rubble_study.m",
+                              "sha256":  "49A7BEA8D5AAC77621AB22C8AF636544D5DED9D66C19F513E3D6E4C5322CA2AC"
+                          },
+                          {
+                              "file":  "run_tests.m",
+                              "sha256":  "5094743D66956ABC045EA664F395E1FE94A374DA73CD2D7182BD262DB316D26E"
+                          },
+                          {
+                              "file":  "sar_autofocus.m",
+                              "sha256":  "838A286D1CA8576B97E3BCE37547E00330822930EF838C1E789E1F09DE1EE7DD"
+                          },
+                          {
+                              "file":  "sar_autofocus_poly.m",
+                              "sha256":  "10C8555D0752498E5A336FE8CFE2EF29A83903F4B2C5E02C1688B643ACF105E5"
+                          },
+                          {
+                              "file":  "sar_cfar_eval.m",
+                              "sha256":  "50ED4A86B6EB1FB2AA6D95697AB2E23AC0A1B9BCF05DCC00E36ED83AD03ED56F"
+                          },
+                          {
+                              "file":  "sar_model_check.m",
+                              "sha256":  "1CD1800504AB252BB2DC08AA61E598891AD6B7B2F0E97CAB2841DC57FAA37FC9"
+                          },
+                          {
+                              "file":  "sar_study.m",
+                              "sha256":  "549E190E8002396E55344CBEE02EC2DA7162493F9C0371D64438D1409759A26B"
+                          },
+                          {
+                              "file":  "sar_swath_tile.m",
+                              "sha256":  "974EC78A8897B8CBF9781474B21BF7199C3C416E504388078B8FCE3641F87252"
+                          },
+                          {
+                              "file":  "sar_tile.m",
+                              "sha256":  "99E3B5BA707267E88F2063B01BA64286F2EB9A4FF89C5C4412C5765BDC418BAF"
+                          },
+                          {
+                              "file":  "search_mission.m",
+                              "sha256":  "E61779CD5552D65741A9C8325559C8821A6393E4D306241FF7CCE913F89AA92B"
+                          },
+                          {
+                              "file":  "sector_gain.m",
+                              "sha256":  "1772D6F1E58B71D2A82A6A38625A276D860351F1F6F581F0D544FA4C7DD57F28"
+                          },
+                          {
+                              "file":  "sense_window.m",
+                              "sha256":  "36694E4A817BD65110D064295F2DC4759C781E9E8867541EBAC70B1482BEBA2B"
+                          },
+                          {
+                              "file":  "sensing_crb.m",
+                              "sha256":  "9DF9304C0CBB0A25D8E6CE60C4CE2B8BD3B963C80E53975CC5EE1A35DFCDA4C6"
+                          },
+                          {
+                              "file":  "sensing_scenario.m",
+                              "sha256":  "78BE5C76C214F09BA3CED8EC2B856851D79C828CC5BC63F08B5B456A79017E54"
+                          },
+                          {
+                              "file":  "stream_to_cw.m",
+                              "sha256":  "D8C383F33588E7DDC619EAC9F8C717BD9C82AB371DEF89505A8B239ABFE28D0C"
+                          },
+                          {
+                              "file":  "strip_mission.m",
+                              "sha256":  "B84547B98B016D942E47526BD4D52DD6688645F42CE91E7F3DA20E3F6CE31610"
+                          },
+                          {
+                              "file":  "target_echo_snr.m",
+                              "sha256":  "EBFFA5C8C43A252B627C5C1C719F752FA90A4782FBE0A45E70B3B943A0C71CC2"
+                          },
+                          {
+                              "file":  "tests\\test_noma_isac.m",
+                              "sha256":  "5787B5B595320E2F6C51C1B9B687CBCC15C09CEEE865D967C789F01BFDCEC555"
+                          },
+                          {
+                              "file":  "waveform_deprecode.m",
+                              "sha256":  "04ED38E3A5C963DD6447C6E473310FC220CADE3687F3BB8C86F7CA5E361F9061"
+                          },
+                          {
+                              "file":  "waveform_detect.m",
+                              "sha256":  "D0AFCA22B85587F82AB79F8A86A6EAC95242A9640B04D8A8856D9AE7D1047530"
+                          },
+                          {
+                              "file":  "waveform_precode.m",
+                              "sha256":  "D9820F18F0CB35361CE5DDA01030510AF19606C345A5D59D3B3408840183C633"
+                          },
+                          {
+                              "file":  "window_study.m",
+                              "sha256":  "C8F8BBD3B7A3D764666DDA93DB02F944E4DB49D80F09C898328B13B91C8CB422"
+                          },
+                          {
+                              "file":  "zero_error_bound.m",
+                              "sha256":  "059A6280F5A1A8D4A86BA1AEBE2D53E8CEEE877E1F8F2E05992160DCFA0FB634"
+                          }
+                      ]
+}

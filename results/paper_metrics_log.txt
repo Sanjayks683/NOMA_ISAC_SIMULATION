@@ -1,0 +1,19 @@
+Offered payload per user: 52.500 Mbit/s, 0.525000 bit/s/Hz nominal, 0.982456 bit/data RE.
+Decoded payload [Rescue NOMA, Survivor NOMA, Rescue OMA, Survivor OMA] Mbit/s: [52.4995898 52.3022021 52.4997266 52.1202979]
+Rescue slant/ground 98.994949 / 85.440037 m; Survivor 122.474487 / 111.803399 m.
+
+ans = 
+
+  <a href="matlab:helpPopup('struct')" style="font-weight:bold">struct</a> with fields:
+
+                                 geometry: [1×1 struct]
+                            normalization: [1×1 struct]
+                                 headline: [1×1 struct]
+                                  goodput: [1×1 struct]
+              fixed_gaussian_rate_data_RE: [6.7958 8.5206]
+              fixed_gaussian_rate_nominal: [3.6315 4.5532]
+    optimized_rescue_gain_percent_at_R2_1: -0.2110
+                                  sensing: [1×1 struct]
+                                   burial: [1×1 struct]
+                                   claims: [1×14 struct]
+

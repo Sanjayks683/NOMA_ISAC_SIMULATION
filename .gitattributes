@@ -1,0 +1,13 @@
+# Preserve exact file bytes across platforms for reproducibility fingerprints.
+* -text whitespace=cr-at-eol
+
+# Keep research datasets and document/image assets out of textual diffs.
+*.mat binary
+*.fig binary
+*.mlx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pptx binary
+*.docx binary

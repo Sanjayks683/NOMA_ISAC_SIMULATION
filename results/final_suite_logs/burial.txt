@@ -1,0 +1,86 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+CFAR calibration (20 noise-only frames, 75292800 cells):
+  textbook alpha 11.54 dB -> actual Pfa 1.19e-05 (design 1e-06)
+  calibrated alpha 12.60 dB -> Pfa 1.00e-06
+Buried-survivor study at 27.0 dBm: Survivor penalty 10.0 + Delta dB, operating point Eb/No 29.6 dB
+  Rescue Team SNR 30.9 dB (unchanged); Survivor SNR 20.9 - Delta dB; CFAR alpha 12.60 dB (calibrated)
+  Analytic grid (21 values of Delta) done (3.2 min).
+  Delta  0.0 dB | Survivor SNR  20.9 dB | raw BER weak NOMA 2.34e-03 / OMA 3.42e-03 | BLER weak NOMA 3.35e-03 / OMA 6.53e-03 (outage 2.19e-03 / 4.10e-03) | sum-rate NOMA 6.80 / OMA 8.53 | 2000 frames (600 decoded), 16.0 min
+  Delta  5.0 dB | Survivor SNR  15.9 dB | raw BER weak NOMA 1.11e-02 / OMA 1.62e-02 | BLER weak NOMA 1.33e-02 / OMA 2.69e-02 (outage 7.66e-03 / 1.53e-02) | sum-rate NOMA 6.68 / OMA 7.72 | 2000 frames (600 decoded), 10.0 min
+  Delta 10.0 dB | Survivor SNR  10.9 dB | raw BER weak NOMA 4.43e-02 / OMA 6.49e-02 | BLER weak NOMA 6.00e-02 / OMA 1.41e-01 (outage 3.14e-02 / 7.05e-02) | sum-rate NOMA 6.40 / OMA 6.95 | 2000 frames (600 decoded), 7.3 min
+  Delta 15.0 dB | Survivor SNR   5.9 dB | raw BER weak NOMA 1.12e-01 / OMA 1.60e-01 | BLER weak NOMA 3.14e-01 / OMA 6.12e-01 (outage 1.59e-01 / 3.59e-01) | sum-rate NOMA 5.93 / OMA 6.26 | 2000 frames (600 decoded), 7.2 min
+  Delta 20.0 dB | Survivor SNR   0.9 dB | raw BER weak NOMA 2.03e-01 / OMA 2.74e-01 | BLER weak NOMA 8.85e-01 / OMA 9.93e-01 (outage 6.69e-01 / 9.38e-01) | sum-rate NOMA 5.38 / OMA 5.73 | 2000 frames (600 decoded), 6.9 min
+  Delta  0.0 dB | radar P_d 1.000 (alone 1.000), range 4.96 cm (CRB 3.15), echo -33.4 dB per RE, int. SNR 26.3 dB | 3.5 min
+  Delta  1.0 dB | radar P_d 0.360 (alone 1.000), range 5.66 cm (CRB 3.97), echo -35.4 dB per RE, int. SNR 24.3 dB | 3.4 min
+  Delta  2.0 dB | radar P_d 0.000 (alone 1.000), range NaN cm (CRB 5.00), echo -37.4 dB per RE, int. SNR 22.3 dB | 3.3 min
+  Delta  3.0 dB | radar P_d 0.000 (alone 1.000), range NaN cm (CRB 6.29), echo -39.4 dB per RE, int. SNR 20.3 dB | 3.2 min
+  Delta  4.0 dB | radar P_d 0.000 (alone 0.945), range NaN cm (CRB 7.92), echo -41.4 dB per RE, int. SNR 18.3 dB | 2.2 min
+  Delta  5.0 dB | radar P_d 0.000 (alone 0.680), range NaN cm (CRB 9.97), echo -43.4 dB per RE, int. SNR 16.3 dB | 2.9 min
+  Delta  6.0 dB | radar P_d 0.000 (alone 0.290), range NaN cm (CRB 12.56), echo -45.4 dB per RE, int. SNR 14.3 dB | 3.2 min
+  Delta  7.0 dB | radar P_d 0.000 (alone 0.090), range NaN cm (CRB 15.81), echo -47.4 dB per RE, int. SNR 12.3 dB | 3.2 min
+  Delta  8.0 dB | radar P_d 0.000 (alone 0.030), range NaN cm (CRB 19.90), echo -49.4 dB per RE, int. SNR 10.3 dB | 3.3 min
+  Delta  9.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 25.05), echo -51.4 dB per RE, int. SNR 8.3 dB | 3.4 min
+  Delta 10.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 31.54), echo -53.4 dB per RE, int. SNR 6.3 dB | 3.2 min
+  Delta 11.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 39.71), echo -55.4 dB per RE, int. SNR 4.3 dB | 3.2 min
+  Delta 12.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 49.99), echo -57.4 dB per RE, int. SNR 2.3 dB | 3.2 min
+  Delta 13.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 62.93), echo -59.4 dB per RE, int. SNR 0.3 dB | 3.2 min
+  Delta 14.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 79.22), echo -61.4 dB per RE, int. SNR -1.7 dB | 3.2 min
+  Delta 15.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 99.74), echo -63.4 dB per RE, int. SNR -3.7 dB | 3.1 min
+  Delta 16.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 125.56), echo -65.4 dB per RE, int. SNR -5.7 dB | 3.2 min
+  Delta 17.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 158.07), echo -67.4 dB per RE, int. SNR -7.7 dB | 3.1 min
+  Delta 18.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 199.00), echo -69.4 dB per RE, int. SNR -9.7 dB | 3.1 min
+  Delta 19.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 250.53), echo -71.4 dB per RE, int. SNR -11.7 dB | 3.2 min
+  Delta 20.0 dB | radar P_d 0.000 (alone 0.000), range NaN cm (CRB 315.39), echo -73.4 dB per RE, int. SNR -13.7 dB | 3.2 min
+  Survivor echo at Delta = 0: 27.0 dB below the Vehicle (rubble 16.3 dB two way); the rule rejects it from Delta = 0.96 dB
+
+  Optimised NOMA vs optimised OMA, Rescue Team rate gain at a guaranteed Survivor rate R2 (27 dBm):
+  Delta    Surv SNR    R2=0.5  xi=0.01   xi=0     R2=1    xi=0.01   xi=0     R2=2    xi=0.01   xi=0   
+     0 dB    20.9 dB          -0.1%   +2.5%         -0.2%   +5.5%         -0.4%  +13.2%
+     1 dB    19.9 dB          -0.1%   +2.9%         -0.3%   +6.3%         -0.6%  +15.3%
+     2 dB    18.9 dB          -0.2%   +3.3%         -0.4%   +7.2%         -0.7%  +17.7%
+     3 dB    17.9 dB          -0.2%   +3.7%         -0.5%   +8.2%         -1.0%  +20.4%
+     4 dB    16.9 dB          -0.3%   +4.2%         -0.6%   +9.3%         -1.3%  +23.5%
+     5 dB    15.9 dB          -0.4%   +4.7%         -0.8%  +10.5%         -1.6%  +27.1%
+     6 dB    14.9 dB          -0.4%   +5.2%         -0.8%  +11.9%         -1.5%  +31.3%
+     7 dB    13.9 dB          -0.4%   +5.8%         -0.8%  +13.4%         -1.1%  +36.4%
+     8 dB    12.9 dB          -0.4%   +6.5%         -0.7%  +15.1%         -0.4%  +42.6%
+     9 dB    11.9 dB          -0.4%   +7.3%         -0.5%  +17.1%         +0.6%  +50.4%
+    10 dB    10.9 dB          -0.3%   +8.1%         -0.3%  +19.4%         +2.3%  +60.4%
+    11 dB     9.9 dB          -0.3%   +9.1%         -0.0%  +22.2%         +4.8%  +74.1%
+    12 dB     8.9 dB          -0.3%  +10.2%         +0.3%  +25.4%         +8.9%  +94.0%
+    13 dB     7.9 dB          -0.3%  +11.4%         +0.7%  +29.4%        +16.5% +125.7%
+    14 dB     6.9 dB          -0.3%  +12.9%         +1.2%  +34.4%        +33.6% +186.3%
+    15 dB     5.9 dB          -0.4%  +14.6%         +1.9%  +40.8%        +79.5% +356.6%
+    16 dB     4.9 dB          -0.5%  +16.7%         +3.1%  +49.5%    infeasible infeasible
+    17 dB     3.9 dB          -0.7%  +19.3%         +5.3%  +62.2%    infeasible infeasible
+    18 dB     2.9 dB          -0.9%  +22.5%         +9.8%  +82.4%    infeasible infeasible
+    19 dB     1.9 dB          -1.2%  +26.7%        +20.9% +120.8%    infeasible infeasible
+    20 dB     0.9 dB          -1.5%  +32.2%        +57.2% +228.8%    infeasible infeasible
+  Buried-survivor study complete (116.9 min).
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits

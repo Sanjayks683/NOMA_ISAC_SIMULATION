@@ -1,0 +1,34 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+Survivor tile (side-looking pass): 63160 patches, cross-range resolution [0.977 0.489 0.244 0.122 0.244 0.244 0.244] m, ground range 1.84 m, 86 s per interval
+40 intervals simulated (64.8 min)
+Survivor  8-element beam  0.05 s                   -3 dB cell 2.25 x 1.30 m | SCR@-15 dB  13.2 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 0.45 0.025 0] | pos RMSE@-15 13.6 cm (median 11.3) | false/km2 [0 0 0 0 0 0] | SNR 55.2 dB
+Survivor  8-element beam  0.10 s                   -3 dB cell 2.25 x 0.70 m | SCR@-15 dB  16.6 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 0.97 0.23 0.025] | pos RMSE@-15 10.2 cm (median 7.4) | false/km2 [0 0 0 0 0 0] | SNR 58.4 dB
+Survivor  8-element beam  0.20 s                   -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  19.9 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 1 0.88 0.15] | pos RMSE@-15 6.0 cm (median 3.8) | false/km2 [0 0 0 0 0 0] | SNR 61.0 dB
+Survivor  8-element beam  0.40 s                   -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  23.1 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 1 1 0.72] | pos RMSE@-15 4.1 cm (median 2.9) | false/km2 [0 0 0 0 0 0] | SNR 63.7 dB
+Survivor  8-element beam  0.20 s, 1 mm path error  -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  18.9 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 1 0.78 0.1] | pos RMSE@-15 17.9 cm (median 18.3) | false/km2 [0 0 0 0 0 0] | SNR 60.3 dB
+Survivor  8-element beam  0.20 s, 3 mm path error  -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  16.8 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [0.9 0.88 0.8 0.75 0.3 0] | pos RMSE@-15 55.5 cm (median 47.4) | false/km2 [0 0 0 0 0 0] | SNR 57.5 dB
+Survivor  8-element beam  0.20 s, 10 mm path error -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  14.5 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [0.23 0.23 0.17 0.05 0 0] | pos RMSE@-15 164.9 cm (median 126.6) | false/km2 [0 0 0 0 0 0] | SNR 54.7 dB
+Survivor  single element  0.05 s                   -3 dB cell 2.25 x 1.30 m | SCR@-15 dB  13.2 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 0.45 0.025 0] | pos RMSE@-15 13.7 cm (median 11.2) | false/km2 [0 0 0 0 0 0] | SNR 44.9 dB
+Survivor  single element  0.10 s                   -3 dB cell 2.25 x 0.70 m | SCR@-15 dB  16.6 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 0.97 0.2 0.025] | pos RMSE@-15 10.2 cm (median 7.5) | false/km2 [0 0 0 0 0 0] | SNR 47.7 dB
+Survivor  single element  0.20 s                   -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  20.0 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 1 0.88 0.15] | pos RMSE@-15 6.0 cm (median 4.0) | false/km2 [0 0 0 0 0 0] | SNR 50.8 dB
+Survivor  single element  0.40 s                   -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  23.2 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 1 1 0.72] | pos RMSE@-15 4.1 cm (median 2.8) | false/km2 [0 0 0 0 0 0] | SNR 54.6 dB
+Survivor  single element  0.20 s, 1 mm path error  -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  19.0 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [1 1 1 1 0.8 0.1] | pos RMSE@-15 17.9 cm (median 18.2) | false/km2 [0 0 0 0 0 0] | SNR 50.5 dB
+Survivor  single element  0.20 s, 3 mm path error  -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  16.8 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [0.9 0.88 0.8 0.78 0.28 0] | pos RMSE@-15 55.3 cm (median 47.5) | false/km2 [0 0 0 0 0 0] | SNR 48.6 dB
+Survivor  single element  0.20 s, 10 mm path error -3 dB cell 2.25 x 0.30 m | SCR@-15 dB  14.5 dB | Pd over gamma [-30 -25 -20 -15 -10 -5] [0.3 0.23 0.2 0.05 0 0] | pos RMSE@-15 164.7 cm (median 126.5) | false/km2 [0 0 0 0 0 0] | SNR 46.6 dB
+Survivor  AUTOFOCUS 1 mm (phase error 0.45 rad RMS after const+linear): gamma [-20 -15 -10] | residual [0.08 0.2 0.93] rad | SCR [24.8 19.7 13.7] dB | Pd no AF [1 1 0.78] -> AF [1 1 0.7] | median position [19 20 27] cm | false alarms [0 0 0] (alpha [13.6 13.5 13.5] dB)
+Survivor  AUTOFOCUS 3 mm (phase error 1.58 rad RMS after const+linear): gamma [-20 -15 -10] | residual [0.09 0.16 1.06] rad | SCR [24.8 19.7 13.4] dB | Pd no AF [0.8 0.75 0.3] -> AF [1 1 0.65] | median position [48 50 37] cm | false alarms [0 0 0] (alpha [14.4 14.1 14] dB)
+Survivor  AUTOFOCUS 10 mm (phase error 5.58 rad RMS after const+linear): gamma [-20 -15 -10] | residual [0.36 1.7 3.85] rad | SCR [24.2 18.6 11.1] dB | Pd no AF [0.17 0.05 0] -> AF [0.95 0.78 0.05] | median position [212 187 174] cm | false alarms [0 0 0] (alpha [17.5 17.5 17.5] dB)
+sar_study(4) complete (65.2 min).

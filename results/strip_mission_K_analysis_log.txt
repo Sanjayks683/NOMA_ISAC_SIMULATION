@@ -1,0 +1,121 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+CFAR guard [12 5] pixels (3.00 m x 0.50 m), frozen from the calibration scene; training [8 8]
+  strip_m1_lane1.mat: 215 x 4000, 0.0174 km^2 nominal, 31508 candidates (2 s)
+  strip_m1_lane2.mat: 389 x 4000, 0.0347 km^2 nominal, 58645 candidates (6 s)
+  strip_m1_lane3.mat: 389 x 4000, 0.0347 km^2 nominal, 64292 candidates (9 s)
+  strip_m1_lane4.mat: 389 x 4000, 0.0347 km^2 nominal, 68915 candidates (13 s)
+  strip_m1_lane5.mat: 389 x 4000, 0.0347 km^2 nominal, 62522 candidates (16 s)
+  strip_m1_lane6.mat: 389 x 4000, 0.0347 km^2 nominal, 63409 candidates (20 s)
+  strip_m1_lane7.mat: 389 x 4000, 0.0347 km^2 nominal, 63508 candidates (23 s)
+  strip_m1_lane8.mat: 389 x 4000, 0.0347 km^2 nominal, 65236 candidates (26 s)
+  strip_m1_lane9.mat: 215 x 4000, 0.0174 km^2 nominal, 33696 candidates (28 s)
+  strip_m2_lane1.mat: 215 x 4000, 0.0174 km^2 nominal, 39440 candidates (30 s)
+  strip_m2_lane2.mat: 389 x 4000, 0.0347 km^2 nominal, 72064 candidates (34 s)
+  strip_m2_lane3.mat: 389 x 4000, 0.0347 km^2 nominal, 69152 candidates (37 s)
+  strip_m2_lane4.mat: 389 x 4000, 0.0347 km^2 nominal, 63685 candidates (41 s)
+  strip_m2_lane5.mat: 389 x 4000, 0.0347 km^2 nominal, 61640 candidates (44 s)
+  strip_m2_lane6.mat: 389 x 4000, 0.0347 km^2 nominal, 69696 candidates (47 s)
+  strip_m2_lane7.mat: 389 x 4000, 0.0347 km^2 nominal, 64507 candidates (50 s)
+  strip_m2_lane8.mat: 389 x 4000, 0.0347 km^2 nominal, 58186 candidates (54 s)
+  strip_m2_lane9.mat: 215 x 4000, 0.0174 km^2 nominal, 28776 candidates (56 s)
+  strip_m3_lane1.mat: 215 x 4000, 0.0174 km^2 nominal, 30339 candidates (58 s)
+  strip_m3_lane2.mat: 389 x 4000, 0.0347 km^2 nominal, 61902 candidates (61 s)
+  strip_m3_lane3.mat: 389 x 4000, 0.0347 km^2 nominal, 65366 candidates (65 s)
+  strip_m3_lane4.mat: 389 x 4000, 0.0347 km^2 nominal, 62907 candidates (68 s)
+  strip_m3_lane5.mat: 389 x 4000, 0.0347 km^2 nominal, 68807 candidates (72 s)
+  strip_m3_lane6.mat: 389 x 4000, 0.0347 km^2 nominal, 59774 candidates (75 s)
+  strip_m3_lane7.mat: 389 x 4000, 0.0347 km^2 nominal, 62992 candidates (79 s)
+  strip_m3_lane8.mat: 389 x 4000, 0.0347 km^2 nominal, 65233 candidates (82 s)
+  strip_m3_lane9.mat: 215 x 4000, 0.0174 km^2 nominal, 35645 candidates (84 s)
+  strip_m4_lane1.mat: 215 x 4000, 0.0174 km^2 nominal, 36641 candidates (85 s)
+  strip_m4_lane2.mat: 389 x 4000, 0.0347 km^2 nominal, 64901 candidates (89 s)
+  strip_m4_lane3.mat: 389 x 4000, 0.0347 km^2 nominal, 70574 candidates (93 s)
+  strip_m4_lane4.mat: 389 x 4000, 0.0347 km^2 nominal, 67209 candidates (96 s)
+  strip_m4_lane5.mat: 389 x 4000, 0.0347 km^2 nominal, 63694 candidates (100 s)
+  strip_m4_lane6.mat: 389 x 4000, 0.0347 km^2 nominal, 62221 candidates (103 s)
+  strip_m4_lane7.mat: 389 x 4000, 0.0347 km^2 nominal, 64451 candidates (106 s)
+  strip_m4_lane8.mat: 389 x 4000, 0.0347 km^2 nominal, 68118 candidates (109 s)
+  strip_m4_lane9.mat: 215 x 4000, 0.0174 km^2 nominal, 36060 candidates (111 s)
+  strip_m5_lane1.mat: 215 x 4000, 0.0174 km^2 nominal, 32373 candidates (113 s)
+  strip_m5_lane2.mat: 389 x 4000, 0.0347 km^2 nominal, 67514 candidates (116 s)
+  strip_m5_lane3.mat: 389 x 4000, 0.0347 km^2 nominal, 63357 candidates (120 s)
+  strip_m5_lane4.mat: 389 x 4000, 0.0347 km^2 nominal, 63264 candidates (123 s)
+  strip_m5_lane5.mat: 389 x 4000, 0.0347 km^2 nominal, 74410 candidates (127 s)
+  strip_m5_lane6.mat: 389 x 4000, 0.0347 km^2 nominal, 62609 candidates (130 s)
+  strip_m5_lane7.mat: 389 x 4000, 0.0347 km^2 nominal, 68312 candidates (134 s)
+  strip_m5_lane8.mat: 389 x 4000, 0.0347 km^2 nominal, 71014 candidates (137 s)
+  strip_m5_lane9.mat: 215 x 4000, 0.0174 km^2 nominal, 35285 candidates (139 s)
+  strip_m6_lane1.mat: 215 x 4000, 0.0174 km^2 nominal, 32011 candidates (141 s)
+  strip_m6_lane2.mat: 389 x 4000, 0.0347 km^2 nominal, 62284 candidates (144 s)
+  strip_m6_lane3.mat: 389 x 4000, 0.0347 km^2 nominal, 70392 candidates (147 s)
+  strip_m6_lane4.mat: 389 x 4000, 0.0347 km^2 nominal, 67243 candidates (151 s)
+  strip_m6_lane5.mat: 389 x 4000, 0.0347 km^2 nominal, 66094 candidates (154 s)
+  strip_m6_lane6.mat: 389 x 4000, 0.0347 km^2 nominal, 59356 candidates (157 s)
+  strip_m6_lane7.mat: 389 x 4000, 0.0347 km^2 nominal, 62133 candidates (161 s)
+  strip_m6_lane8.mat: 389 x 4000, 0.0347 km^2 nominal, 58227 candidates (164 s)
+  strip_m6_lane9.mat: 215 x 4000, 0.0174 km^2 nominal, 29622 candidates (166 s)
+alpha, ideal navigation    : [15.14 15.56;15.14 15.55;15.14 15.54] dB at P_fa [1e-06 5e-07] (gamma [-20 -15 -10])
+alpha, 3 mm, no autofocus  : [15.15 15.61;15.15 15.62;15.15 15.63] dB at P_fa [1e-06 5e-07] (gamma [-20 -15 -10])
+alpha, 3 mm, autofocus everywhere: [15.42 15.81;15.72 16.15;15.67 16.12] dB at P_fa [1e-06 5e-07] (gamma [-20 -15 -10])
+alpha, 3 mm, gated autofocus: [15.35 15.78;15.34 15.78;15.4 15.83] dB at P_fa [1e-06 5e-07] (gamma [-20 -15 -10])
+alpha, 3 mm, cued autofocus: [16.31 16.69;16.31 16.69;16.31 16.69] dB at P_fa [1e-06 5e-07] (gamma [-20 -15 -10])
+Cued tiles vs whole strip (single), ideal navigation    : both 102, cued only 15, strip only 3, neither 0
+Cued tiles vs whole strip (single), 3 mm, no autofocus  : both 40, cued only 22, strip only 21, neither 37
+Cued tiles vs whole strip (single), 3 mm, autofocus everywhere: both 78, cued only 11, strip only 12, neither 19
+Cued tiles vs whole strip (single), 3 mm, gated autofocus: both 77, cued only 12, strip only 14, neither 17
+Cued tiles vs whole strip (single), 3 mm, cued autofocus: both 79, cued only 10, strip only 12, neither 19
+False alarms within 10 m of a target, ideal navigation    : [2 2 1] of [6 6 5] (single), [1 1 0] of [8 8 7] (per look at 5e-7)
+False alarms within 10 m of a target, 3 mm, no autofocus  : [1 1 0] of [4 4 3] (single), [1 1 0] of [5 5 4] (per look at 5e-7)
+False alarms within 10 m of a target, 3 mm, autofocus everywhere: [18 8 3] of [21 9 5] (single), [18 7 2] of [42 13 9] (per look at 5e-7)
+False alarms within 10 m of a target, 3 mm, gated autofocus: [12 7 4] of [22 9 7] (single), [11 6 3] of [31 12 10] (per look at 5e-7)
+False alarms within 10 m of a target, 3 mm, cued autofocus: [1 1 0] of [7 7 6] (single), [1 1 0] of [6 6 5] (per look at 5e-7)
+SCR of a 1 m^2 target (ideal navigation, gamma -15): near half median 20.5 dB, far half 20.7 dB, all 20.7 dB (240 looks)
+Double coverage, Survivor  (3 mm, cued autofocus, gamma -15, 5e-7 per look): found by both looks 45, by one 3, of 48
+Double coverage, Vehicle   (3 mm, cued autofocus, gamma -15, 5e-7 per look): found by both looks 24, by one 0, of 24
+Double coverage, Debris    (3 mm, cued autofocus, gamma -15, 5e-7 per look): found by both looks 11, by one 13, of 48
+Survivor  (48) ideal navigation     P_d single [1 1 0.69] | double [1 1 0.73] | double at 1e-6 [1 1 0.83] | median err [5 4 4] cm
+Survivor  (48) 3 mm, no autofocus   P_d single [0.83 0.67 0.21] | double [0.96 0.83 0.29] | double at 1e-6 [0.98 0.9 0.33] | median err [37 27 27] cm
+Survivor  (48) 3 mm, autofocus everywhere P_d single [1 0.96 0.23] | double [1 0.98 0.4] | double at 1e-6 [1 0.98 0.48] | median err [35 22 22] cm
+Survivor  (48) 3 mm, gated autofocus P_d single [1 0.96 0.27] | double [1 0.98 0.46] | double at 1e-6 [1 0.98 0.54] | median err [35 22 22] cm
+Survivor  (48) 3 mm, cued autofocus P_d single [1 0.98 0.42] | double [1 1 0.44] | double at 1e-6 [1 1 0.5] | median err [25 18 19] cm
+Vehicle   (24) ideal navigation     P_d single [1 1 1] | double [1 1 1] | double at 1e-6 [1 1 1] | median err [4 5 5] cm
+Vehicle   (24) 3 mm, no autofocus   P_d single [0.83 0.79 0.71] | double [0.96 0.96 0.92] | double at 1e-6 [1 0.96 0.92] | median err [23 21 21] cm
+Vehicle   (24) 3 mm, autofocus everywhere P_d single [1 1 1] | double [1 1 1] | double at 1e-6 [1 1 1] | median err [25 26 26] cm
+Vehicle   (24) 3 mm, gated autofocus P_d single [1 1 1] | double [1 1 1] | double at 1e-6 [1 1 1] | median err [25 26 26] cm
+Vehicle   (24) 3 mm, cued autofocus P_d single [1 1 1] | double [1 1 1] | double at 1e-6 [1 1 1] | median err [25 18 18] cm
+Debris    (48) ideal navigation     P_d single [1 0.69 0.062] | double [1 0.75 0.083] | double at 1e-6 [1 0.88 0.15] | median err [9 8 8] cm
+Debris    (48) 3 mm, no autofocus   P_d single [0.67 0.21 0.021] | double [0.88 0.19 0] | double at 1e-6 [0.92 0.27 0.042] | median err [32 29 29] cm
+Debris    (48) 3 mm, autofocus everywhere P_d single [0.98 0.42 0.021] | double [1 0.48 0] | double at 1e-6 [1 0.54 0.021] | median err [61 52 43] cm
+Debris    (48) 3 mm, gated autofocus P_d single [0.98 0.44 0] | double [1 0.48 0] | double at 1e-6 [1 0.54 0] | median err [60 43 40] cm
+Debris    (48) 3 mm, cued autofocus P_d single [1 0.42 0] | double [1 0.5 0.021] | double at 1e-6 [1 0.56 0.021] | median err [28 27 26] cm
+False alarms, ideal navigation    : single [6 6 5] | double [8 8 7] | double at 1e-6 [12 12 11] (gamma [-20 -15 -10])
+False alarms, 3 mm, no autofocus  : single [4 4 3] | double [5 5 4] | double at 1e-6 [10 10 9] (gamma [-20 -15 -10])
+False alarms, 3 mm, autofocus everywhere: single [21 9 5] | double [42 13 9] | double at 1e-6 [50 20 14] (gamma [-20 -15 -10])
+False alarms, 3 mm, gated autofocus: single [22 9 7] | double [31 12 10] | double at 1e-6 [39 19 14] (gamma [-20 -15 -10])
+False alarms, 3 mm, cued autofocus: single [7 7 6] | double [6 6 5] | double at 1e-6 [16 17 16] (gamma [-20 -15 -10])
+Ground searched 0.8322 km^2 (6 missions); imagery 0.8322 km^2 in single, 1.6649 km^2 in double coverage
+Flight: single coverage 155 s, double coverage 325 s (turn radius 21.8 m)
+P_d per look with autofocus, gamma -15, near / far half of the swath: [1 0.98;1 1;0.38 0.46]
+Autofocus, blocks holding a Survivor (107): phase error median 1.27 -> 0.14 rad (gamma -15), 89 % below pi/4
+Autofocus, blocks holding a Vehicle (52): phase error median 1.22 -> 0.08 rad (gamma -15), 100 % below pi/4
+Autofocus, blocks holding a Debris (105): phase error median 1.46 -> 1.29 rad (gamma -15), 32 % below pi/4
+Autofocus, target-free blocks (7416): 1.33 -> 1.85 rad (nothing to focus on)
+Cued autofocus, Survivor  (single, gamma -15): prescreened 1.00; statistic navigation-only 16.7 -> refocused 21.1 dB (median)
+Cued autofocus, Vehicle   (single, gamma -15): prescreened 1.00; statistic navigation-only 22.2 -> refocused 28.1 dB (median)
+Cued autofocus, Debris    (single, gamma -15): prescreened 0.96; statistic navigation-only 13.0 -> refocused 16.2 dB (median)
+Cued autofocus, target-free candidates: 11333 per km^2 prescreened; refocused statistic above 12.7 / 14 / 15 dB: 1475 / 403 / 127
+Gated autofocus (gamma -15): applied to 61.0 % of target-free blocks; to 100 % of blocks holding a Survivor; to 100 % of blocks holding a Vehicle; to 95 % of blocks holding a Debris
+strip_mission analysis complete (2.8 min).

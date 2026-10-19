@@ -1,0 +1,50 @@
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+free space               P_LoS Rescue 1.00 Survivor 1.00 | outage (NOMA strong/weak, OMA strong/weak), generic: [5e-06 0.0023 5e-06 0.0042] | Sivers: [8e-05 0.034 3.5e-05 0.075] | 64-el: [0 0.00024 0 0.0004]
+3GPP RMa                 P_LoS Rescue 0.93 Survivor 0.90 | outage (NOMA strong/weak, OMA strong/weak), generic: [0.0046 0.018 0.0027 0.027] | Sivers: [0.031 0.11 0.02 0.19] | 64-el: [0.0005 0.0028 0.0003 0.0047]
+3GPP UMa (urban bound)   P_LoS Rescue 0.41 Survivor 0.30 | outage (NOMA strong/weak, OMA strong/weak), generic: [0.21 0.48 0.15 0.56] | Sivers: [0.49 0.69 0.43 0.72] | 64-el: [0.042 0.16 0.025 0.23]
+P_d(SNR) logistic: 50 % at -36.1 dB, width 1.09 dB, rms misfit 0.020
+RCS 0.3 m^2: range with P_d >= 0.9 (m), rows free space / RMa / UMa, columns generic / Sivers / 64-el:
+   360   140   560
+   120    60   120
+   NaN   NaN   NaN
+
+  the same given line of sight (sweep ends at 560 m):
+   360   140   560
+   200    80   420
+   220    80   440
+
+RCS 1.0 m^2: range with P_d >= 0.9 (m), rows free space / RMa / UMa, columns generic / Sivers / 64-el:
+   500   180   560
+   120    80   120
+   NaN   NaN   NaN
+
+  the same given line of sight (sweep ends at 560 m):
+   500   180   560
+   280   100   540
+   280   120   560
+
+RCS 5.0 m^2: range with P_d >= 0.9 (m), rows free space / RMa / UMa, columns generic / Sivers / 64-el:
+   560   280   560
+   120   100   120
+   NaN   NaN   NaN
+
+  the same given line of sight (sweep ends at 560 m):
+   560   280   560
+   400   160   560
+   420   180   560
+
+Targets in the swath visible to one look / either of two looks: RMa 0.89 / 0.99, UMa 0.27 / 0.47
+Radar SNR change against the generic radio: [0 -16.4 12.6] dB

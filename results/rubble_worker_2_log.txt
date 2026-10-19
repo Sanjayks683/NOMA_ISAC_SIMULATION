@@ -1,0 +1,78 @@
+[Warning: Directory already exists.] 
+[> In rubble_study>run_worker (line 130)
+In rubble_study (line 69)] 
+=== NOMA-ISAC Simulation Parameters ===
+Carrier Freq: 28.00 GHz, Bandwidth: 100.0 MHz
+N_fft: 512, N_cp: 128, Symbols: 256
+Data SCs: 342, Pilot SCs: 114 (comb spacing 4, uniform)
+NOMA Power - Strong (a1): 0.20, Weak (a2): 0.80
+Sensing band: 457 subcarriers; range 575.60 m (3 gates of 191.87 m CP) / 767.47 m (grid); furthest target 159.37 m
+Receive array: 8 elements (12.2 dBi each, +9.0 dB beamforming), 10 beams, taper 30 dB, beam guard 4
+Range resolution c/2B: 1.68 m (bin 0.75 m); velocity resolution: 3.27 m/s (bin 1.63 m/s)
+Window taylorwin: peak sidelobe -38.9 dB, CFAR guard [range doppler] = [5 4] cells, artefact rejection 28.9 dB
+Target Range: 122.47 m, Radial Vel: 12.25 m/s, Doppler: 2287.77 Hz
+Link budget: P_tx 27.0 dBm, Tx sector 15.2 dBi, Rx 12.2 dBi per element, radar NF 7.0 dB, losses 3.0 dB
+Survivor: buried 1; rubble 8.15 dB one way (link), echo loss 16.30 dB (two way)
+=======================================
+Payload per OFDM symbol: NOMA 684 + 684 bits | OMA 684 + 684 bits
+T = 0.4 s, slice   2: 389 x 480 pixels, 206386 patches, 9 scatterers, candidates cued [58 48 58 48]; 472 s (simulation 379 s)
+worker 2: 7.9 min so far
+T = 0.4 s, slice  10: 389 x 480 pixels, 206386 patches, 5 scatterers, candidates cued [65 56 66 57]; 461 s (simulation 360 s)
+worker 2: 15.5 min so far
+T = 0.4 s, slice  18: 389 x 480 pixels, 206386 patches, 6 scatterers, candidates cued [65 61 68 63]; 454 s (simulation 349 s)
+worker 2: 23.1 min so far
+T = 0.4 s, slice  26: 389 x 480 pixels, 206386 patches, 7 scatterers, candidates cued [57 51 56 50]; 437 s (simulation 347 s)
+worker 2: 30.4 min so far
+T = 0.4 s, slice  34: 389 x 480 pixels, 206386 patches, 5 scatterers, candidates cued [50 50 51 51]; 428 s (simulation 342 s)
+worker 2: 37.5 min so far
+T = 0.4 s, slice  42: 389 x 480 pixels, 206386 patches, 6 scatterers, candidates cued [73 69 75 71]; 464 s (simulation 343 s)
+worker 2: 45.3 min so far
+T = 0.4 s, slice  50: 389 x 480 pixels, 206386 patches, 7 scatterers, candidates cued [60 58 60 58]; 443 s (simulation 343 s)
+worker 2: 52.6 min so far
+T = 0.4 s, slice  58: 389 x 480 pixels, 206386 patches, 9 scatterers, candidates cued [56 48 57 49]; 433 s (simulation 345 s)
+worker 2: 59.9 min so far
+T = 0.4 s, slice  66: 389 x 480 pixels, 206386 patches, 9 scatterers, candidates cued [45 44 45 44]; 415 s (simulation 341 s)
+worker 2: 66.8 min so far
+T = 0.4 s, slice  74: 389 x 480 pixels, 206386 patches, 4 scatterers, candidates cued [58 53 59 54]; 432 s (simulation 339 s)
+worker 2: 74.0 min so far
+T = 0.4 s, slice  82: 389 x 480 pixels, 206386 patches, 3 scatterers, candidates cued [44 41 44 41]; 408 s (simulation 337 s)
+worker 2: 80.8 min so far
+T = 0.4 s, slice  90: 389 x 480 pixels, 206386 patches, 3 scatterers, candidates cued [54 51 54 51]; 425 s (simulation 337 s)
+worker 2: 87.9 min so far
+T = 0.4 s, slice  98: 389 x 480 pixels, 206386 patches, 6 scatterers, candidates cued [61 57 65 61]; 441 s (simulation 338 s)
+worker 2: 95.2 min so far
+T = 0.4 s, slice 106: 389 x 480 pixels, 206386 patches, 5 scatterers, candidates cued [52 46 54 48]; 424 s (simulation 338 s)
+worker 2: 102.3 min so far
+T = 0.4 s, slice 114: 389 x 480 pixels, 206386 patches, 4 scatterers, candidates cued [62 54 62 54]; 433 s (simulation 336 s)
+worker 2: 109.5 min so far
+T = 0.2 s, slice   2: 389 x 240 pixels, 80340 patches, 9 scatterers, candidates cued [41 34 45 37]; 113 s (simulation 81 s)
+worker 2: 111.4 min so far
+T = 0.2 s, slice  10: 389 x 240 pixels, 80340 patches, 5 scatterers, candidates cued [43 37 43 37]; 114 s (simulation 80 s)
+worker 2: 113.3 min so far
+T = 0.2 s, slice  18: 389 x 240 pixels, 80340 patches, 6 scatterers, candidates cued [48 38 51 41]; 115 s (simulation 79 s)
+worker 2: 115.2 min so far
+T = 0.2 s, slice  26: 389 x 240 pixels, 80340 patches, 7 scatterers, candidates cued [41 38 42 39]; 111 s (simulation 78 s)
+worker 2: 117.1 min so far
+T = 0.2 s, slice  34: 389 x 240 pixels, 80340 patches, 5 scatterers, candidates cued [30 29 31 28]; 102 s (simulation 78 s)
+worker 2: 118.8 min so far
+T = 0.2 s, slice  42: 389 x 240 pixels, 80340 patches, 6 scatterers, candidates cued [37 33 41 37]; 111 s (simulation 79 s)
+worker 2: 120.6 min so far
+T = 0.2 s, slice  50: 389 x 240 pixels, 80340 patches, 7 scatterers, candidates cued [34 32 34 32]; 108 s (simulation 80 s)
+worker 2: 122.4 min so far
+T = 0.2 s, slice  58: 389 x 240 pixels, 80340 patches, 9 scatterers, candidates cued [37 33 38 34]; 110 s (simulation 80 s)
+worker 2: 124.3 min so far
+T = 0.2 s, slice  66: 389 x 240 pixels, 80340 patches, 9 scatterers, candidates cued [32 32 32 32]; 100 s (simulation 76 s)
+worker 2: 125.9 min so far
+T = 0.2 s, slice  74: 389 x 240 pixels, 80340 patches, 4 scatterers, candidates cued [36 36 37 37]; 86 s (simulation 63 s)
+worker 2: 127.4 min so far
+T = 0.2 s, slice  82: 389 x 240 pixels, 80340 patches, 3 scatterers, candidates cued [31 32 31 32]; 79 s (simulation 56 s)
+worker 2: 128.7 min so far
+T = 0.2 s, slice  90: 389 x 240 pixels, 80340 patches, 3 scatterers, candidates cued [41 37 43 39]; 103 s (simulation 73 s)
+worker 2: 130.4 min so far
+T = 0.2 s, slice  98: 389 x 240 pixels, 80340 patches, 6 scatterers, candidates cued [39 37 40 38]; 102 s (simulation 73 s)
+worker 2: 132.1 min so far
+T = 0.2 s, slice 106: 389 x 240 pixels, 80340 patches, 5 scatterers, candidates cued [36 33 36 33]; 98 s (simulation 73 s)
+worker 2: 133.7 min so far
+T = 0.2 s, slice 114: 389 x 240 pixels, 80340 patches, 4 scatterers, candidates cued [49 46 49 46]; 104 s (simulation 68 s)
+worker 2: 135.5 min so far
+worker 2 of 8 complete (135.5 min).
