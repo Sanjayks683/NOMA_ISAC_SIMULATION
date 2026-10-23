@@ -24,3 +24,7 @@ desktop.ini
 /paper/manuscript/*.synctex.gz
 /paper/**/*.aux
 /paper/**/*.log
+
+# Cited reference PDFs are not redistributed; fetch them locally from the
+# "source" URLs in paper/references/download_manifest.json
+/paper/references/*.pdf
